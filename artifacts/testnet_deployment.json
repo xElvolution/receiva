@@ -1,0 +1,25 @@
+{
+  "network": "test",
+  "extrinsics": [],
+  "checked_block": 8705230,
+  "owner_coldkey": "5Cm4ywH2azxJ8gWPFgpsdw76PbNsgMKmCVzomTgCZSvk2M9M",
+  "owner_balance_tao": 0.0,
+  "subnet_registration_cost_tao": 1.0,
+  "hotkeys": {
+    "validator": "5DLM8Su4Y8kYjrfYch4gg4JUTWRFGzGFCzivahCqGnxsqbTx",
+    "miner1": "5HQrsSwxnUPxTA2iYZZhoM2PNnYGb1x1N3TtqpwbErP7yEZK",
+    "miner2": "5DnZpamow8XMBahjTSAsVP2Md7APMXCKahQRt2c6qAyqTuPX",
+    "miner3": "5CaLi4r3Jzx6u7ia2t7fBpjySP8PRKTswPexppP4G2ZhVRjh",
+    "miner4": "5DSXvuCK27VDCocdjw87gZQma5D3VEtfmDv162utEzgtcqzK",
+    "miner5": "5HYzGL9miX3KYU9bJ5Q9aF5LT86gmoHwJdnvotATkjJJDsJ6",
+    "miner6": "5CVWzr2k6Cmjhb7NqZnbxmLFNeVUrBo4bKWnx9gPuSMmkUSo"
+  },
+  "status": "awaiting_testnet_funding",
+  "netuid": null,
+  "minimum_test_tao_needed": 2.2,
+  "funding": {
+    "faucet": "https://taoswap.org/testnet-faucet",
+    "note": "Connect a wallet on the faucet page and claim test TAO (1, 5 or 10 TAO per claim, 10 TAO per address cap) to the owner coldkey. The faucet asks humans not to script it.",
+    "send_to": "5Cm4ywH2azxJ8gWPFgpsdw76PbNsgMKmCVzomTgCZSvk2M9M"
+  }
+}

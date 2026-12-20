@@ -1,0 +1,72 @@
+/workspace/receiva/.venv/lib/python3.12/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /workspace/receiva/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /workspace/receiva
+plugins: anyio-4.16.0, asyncio-1.5.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 15 items
+
+tests/test_network_and_api.py::test_unsigned_and_foreign_validator_requests_are_rejected PASSED [  6%]
+tests/test_network_and_api.py::test_commit_reveal_round_over_signed_http PASSED [ 13%]
+tests/test_network_and_api.py::test_api_endpoints PASSED                 [ 20%]
+tests/test_protocol.py::test_synapse_roundtrip_serialization PASSED      [ 26%]
+tests/test_protocol.py::test_quote_bounds_enforced PASSED                [ 33%]
+tests/test_protocol.py::test_packet_validation PASSED                    [ 40%]
+tests/test_protocol.py::test_commit_reveal_binding PASSED                [ 46%]
+tests/test_scoring.py::test_proper_scoring_rules_reward_truth PASSED     [ 53%]
+tests/test_scoring.py::test_pinball_and_ece_reward_accuracy PASSED       [ 60%]
+tests/test_scoring.py::test_copycat_weight_collapses_while_honest_miners_gain PASSED [ 66%]
+tests/test_scoring.py::test_constant_quotes_are_gated PASSED             [ 73%]
+tests/test_scoring.py::test_source_is_not_punished_for_being_copied PASSED [ 80%]
+tests/test_scoring.py::test_accurate_miner_outranks_noisy_miner PASSED   [ 86%]
+tests/test_scoring.py::test_fingerprint_matrix_symmetry PASSED           [ 93%]
+tests/test_scoring.py::test_consensus_is_weight_average PASSED           [100%]
+
+=============================== warnings summary ===============================
+tests/test_network_and_api.py: 5 warnings
+tests/test_scoring.py: 12 warnings
+  /workspace/receiva/.venv/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+    warnings.warn(depr_msg, FutureWarning)
+
+tests/test_network_and_api.py::test_api_endpoints
+  /workspace/receiva/.venv/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+tests/test_network_and_api.py::test_api_endpoints
+tests/test_scoring.py::test_copycat_weight_collapses_while_honest_miners_gain
+tests/test_scoring.py::test_constant_quotes_are_gated
+tests/test_scoring.py::test_source_is_not_punished_for_being_copied
+tests/test_scoring.py::test_accurate_miner_outranks_noisy_miner
+  /workspace/receiva/.venv/lib/python3.12/site-packages/lifelines/fitters/__init__.py:1779: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    self._time_fit_was_called = datetime.utcnow().strftime("%Y-%m-%d %H:%M:%S") + " UTC"
+
+tests/test_network_and_api.py::test_api_endpoints
+tests/test_scoring.py::test_copycat_weight_collapses_while_honest_miners_gain
+tests/test_scoring.py::test_constant_quotes_are_gated
+tests/test_scoring.py::test_source_is_not_punished_for_being_copied
+tests/test_scoring.py::test_accurate_miner_outranks_noisy_miner
+  /workspace/receiva/.venv/lib/python3.12/site-packages/lifelines/fitters/__init__.py:1824: Pandas4Warning: Starting with pandas version 4.0 all arguments of std will be keyword-only.
+    _norm_std = Xs.std(0)
+
+tests/test_network_and_api.py::test_api_endpoints
+tests/test_scoring.py::test_copycat_weight_collapses_while_honest_miners_gain
+tests/test_scoring.py::test_constant_quotes_are_gated
+tests/test_scoring.py::test_source_is_not_punished_for_being_copied
+tests/test_scoring.py::test_accurate_miner_outranks_noisy_miner
+  /workspace/receiva/.venv/lib/python3.12/site-packages/lifelines/fitters/__init__.py:1828: Pandas4Warning: Starting with pandas version 4.0 all arguments of std will be keyword-only.
+    self._norm_std = Xs.std(0)
+
+tests/test_network_and_api.py::test_api_endpoints
+tests/test_scoring.py::test_copycat_weight_collapses_while_honest_miners_gain
+tests/test_scoring.py::test_constant_quotes_are_gated
+tests/test_scoring.py::test_source_is_not_punished_for_being_copied
+tests/test_scoring.py::test_accurate_miner_outranks_noisy_miner
+  /workspace/receiva/.venv/lib/python3.12/site-packages/lifelines/fitters/__init__.py:3239: Pandas4Warning: Starting with pandas version 4.0 all arguments of std will be keyword-only.
+    constant_col = (Xs.std(0) < 1e-8).idxmax()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================= 15 passed, 38 warnings in 40.36s =======================

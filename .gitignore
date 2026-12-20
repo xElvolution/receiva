@@ -1,0 +1,9 @@
+.venv/
+.wallets/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+*.log
+artifacts/*.tmp
+web/node_modules/

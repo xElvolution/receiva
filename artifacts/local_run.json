@@ -1,0 +1,3205 @@
+{
+  "generated_at": 1797807475.499633,
+  "network": "local signed-HTTP subnet run",
+  "dataset": "Receiva synthetic benchmark v1 (no real obligors)",
+  "validator_hotkey": "5DLM8Su4Y8kYjrfYch4gg4JUTWRFGzGFCzivahCqGnxsqbTx",
+  "unsigned_request_status": 403,
+  "miners": [
+    {
+      "miner_id": "uid0",
+      "uid": 0,
+      "hotkey": "5HQrsSwxnUPxTA2iYZZhoM2PNnYGb1x1N3TtqpwbErP7yEZK",
+      "strategy": "gbm",
+      "label": "Gradient boosted hazard",
+      "model_commitment_hash": "085cf22b44fa6e50dc681f6bfb372c465842f39fbaaa6503cd01e1c3c34ad429"
+    },
+    {
+      "miner_id": "uid1",
+      "uid": 1,
+      "hotkey": "5DnZpamow8XMBahjTSAsVP2Md7APMXCKahQRt2c6qAyqTuPX",
+      "strategy": "weibull",
+      "label": "Weibull survival days",
+      "model_commitment_hash": "3f24c3c66d5bae3d365a2a2989fe75b29ac3f1bcdc0d8a65e7f8c044fb026eed"
+    },
+    {
+      "miner_id": "uid2",
+      "uid": 2,
+      "hotkey": "5CaLi4r3Jzx6u7ia2t7fBpjySP8PRKTswPexppP4G2ZhVRjh",
+      "strategy": "bayes",
+      "label": "Bayesian hierarchical sector",
+      "model_commitment_hash": "8d4efb63c1dc5e81091020ada9e609fccff3191af81f930073a0451713a605e4"
+    },
+    {
+      "miner_id": "uid3",
+      "uid": 3,
+      "hotkey": "5DSXvuCK27VDCocdjw87gZQma5D3VEtfmDv162utEzgtcqzK",
+      "strategy": "noisy",
+      "label": "Noisy gradient boosted",
+      "model_commitment_hash": "0ac430f013783d9b7b6298eb31947a5ae2659f9d5f1e5d08c602800d452ac66c"
+    },
+    {
+      "miner_id": "uid4",
+      "uid": 4,
+      "hotkey": "5HYzGL9miX3KYU9bJ5Q9aF5LT86gmoHwJdnvotATkjJJDsJ6",
+      "strategy": "constant",
+      "label": "Constant base rate",
+      "model_commitment_hash": "55bffaf2a7cb21071e4d071e95193678ada3f81c2b09cd1c99e5cf2deb47b2c9"
+    },
+    {
+      "miner_id": "uid5",
+      "uid": 5,
+      "hotkey": "5CVWzr2k6Cmjhb7NqZnbxmLFNeVUrBo4bKWnx9gPuSMmkUSo",
+      "strategy": "copycat",
+      "label": "Relay copycat of uid0",
+      "model_commitment_hash": "copycat-relay"
+    }
+  ],
+  "history": [
+    {
+      "round_id": "rnd_5771ad22b83c",
+      "tasks": 128,
+      "default_rate": 0.1953125,
+      "invalid": {},
+      "miners": [
+        {
+          "miner_id": "uid0",
+          "brier": 0.0824439997624922,
+          "log_loss": 0.2763219627461222,
+          "pinball_days": 0.09014033691869641,
+          "mae_days": 29.149226562499997,
+          "ece": 0.0442176484375,
+          "valid": true,
+          "commit_time": 0.09376868999970611,
+          "accuracy": 0.3810559095488839,
+          "originality": 1.0,
+          "dispersion": 0.28359380200053835,
+          "copy_score": 0.0,
+          "copied_from": null,
+          "score": 0.05533069223112954,
+          "weight": 0.2821770037553818,
+          "ema_weight": 0.2821770037553818,
+          "strategy": "gbm",
+          "uid": 0
+        },
+        {
+          "miner_id": "uid1",
+          "brier": 0.08300151037771875,
+          "log_loss": 0.2774094638753118,
+          "pinball_days": 0.11363129286918758,
+          "mae_days": 35.330031250000005,
+          "ece": 0.07661334375,
+          "valid": true,
+          "commit_time": 0.09377284500806127,
+          "accuracy": 0.32182351677449206,
+          "originality": 1.0,
+          "dispersion": 0.25206638659464414,
+          "copy_score": 0.0,
+          "copied_from": null,
+          "score": 0.033331382621596205,
+          "weight": 0.10239908324328348,
+          "ema_weight": 0.10239908324328348,
+          "strategy": "weibull",
+          "uid": 1
+        },
+        {
+          "miner_id": "uid2",
+          "brier": 0.07919329080696876,
+          "log_loss": 0.270099932182271,
+          "pinball_days": 0.11206773238128834,
+          "mae_days": 34.02840625,
+          "ece": 0.039371609375000005,
+          "valid": true,
+          "commit_time": 0.09377506100281607,
+          "accuracy": 0.37483449868734464,
+          "originality": 1.0,
+          "dispersion": 0.2747939884044524,
+          "copy_score": 0.0,
+          "copied_from": null,
+          "score": 0.05266458494371038,
+          "weight": 0.25563878340061413,
+          "ema_weight": 0.25563878340061413,
+          "strategy": "bayes",
+          "uid": 2
+        },
+        {
+          "miner_id": "uid3",
+          "brier": 0.07379370210675,
+          "log_loss": 0.24994544834758853,
+          "pinball_days": 0.09760576895558279,
+          "mae_days": 30.756281249999997,
+          "ece": 0.04490293749999999,
+          "valid": true,
+          "commit_time": 0.09377635500277393,
+          "accuracy": 0.39680362697681987,
+          "originality": 1.0,
+          "dispersion": 0.2892724059279648,
+          "copy_score": 0.0,
+          "copied_from": null,
+          "score": 0.062477968452772,
+          "weight": 0.3597851296007206,
+          "ema_weight": 0.3597851296007206,
+          "strategy": "noisy",
+          "uid": 3
+        },
+        {
+          "miner_id": "uid4",
+          "brier": 0.15720078125,
+          "log_loss": 0.4939455719999768,
+          "pinball_days": 0.22073512541150936,
+          "mae_days": 51.62890625,
+          "ece": 0.005937499999999957,
+          "valid": true,
+          "commit_time": 0.09377729400875978,
+          "accuracy": 0.18990061235717914,
+          "originality": 0.0,
+          "dispersion": 5.551115123125783e-17,
+          "copy_score": 0.0,
+          "copied_from": null,
+          "score": 0.0,
+          "weight": 0.0,
+          "ema_weight": 0.0,
+          "strategy": "constant",
+          "uid": 4
+        },
+        {
+          "miner_id": "uid5",
+          "brier": 0.08242420660052342,
+          "log_loss": 0.27575989763271974,
+          "pinball_days": 0.09019187907367691,
+          "mae_days": 29.1770703125,
+          "ece": 0.0444786640625,
+          "valid": true,
+          "commit_time": 0.10235324699897319,
+          "accuracy": 0.38089869114175456,
+          "originality": 0.0,
+          "dispersion": 0.2836360277447442,
+          "copy_score": 1.0,
+          "copied_from": "uid0",
+          "score": 0.0,
+          "weight": 0.0,
+          "ema_weight": 0.0,
+          "strategy": "copycat",
+          "uid": 5
+        }
+      ],
+      "weights": {
+        "uid0": 0.2821770037553818,
+        "uid1": 0.10239908324328348,
+        "uid2": 0.25563878340061413,
+        "uid3": 0.3597851296007206,
+        "uid4": 0.0,
+        "uid5": 0.0
+      },
+      "ema_weights": {
+        "uid0": 0.2821770037553818,
+        "uid1": 0.10239908324328348,
+        "uid2": 0.25563878340061413,
+        "uid3": 0.3597851296007206,
+        "uid4": 0.0,
+        "uid5": 0.0
+      },
+      "fingerprint": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "residual_similarity": [
+        [
+          1.0,
+          -0.5454,
+          -0.473,
+          0.3005,
+          -0.6329,
+          0.7961
+        ],
+        [
+          -0.5454,
+          1.0,
+          0.3715,
+          -0.4638,
+          0.5235,
+          -0.4707
+        ],
+        [
+          -0.473,
+          0.3715,
+          1.0,
+          -0.4776,
+          0.3325,
+          -0.4852
+        ],
+        [
+          0.3005,
+          -0.4638,
+          -0.4776,
+          1.0,
+          -0.3792,
+          0.2193
+        ],
+        [
+          -0.6329,
+          0.5235,
+          0.3325,
+          -0.3792,
+          1.0,
+          -0.5386
+        ],
+        [
+          0.7961,
+          -0.4707,
+          -0.4852,
+          0.2193,
+          -0.5386,
+          1.0
+        ]
+      ],
+      "ids": [
+        "uid0",
+        "uid1",
+        "uid2",
+        "uid3",
+        "uid4",
+        "uid5"
+      ],
+      "commit_times": {
+        "uid0": 0.09376868999970611,
+        "uid1": 0.09377284500806127,
+        "uid2": 0.09377506100281607,
+        "uid3": 0.09377635500277393,
+        "uid4": 0.09377729400875978,
+        "uid5": 0.10235324699897319
+      },
+      "model_hashes": {
+        "uid0": "085cf22b44fa6e50dc681f6bfb372c465842f39fbaaa6503cd01e1c3c34ad429",
+        "uid1": "3f24c3c66d5bae3d365a2a2989fe75b29ac3f1bcdc0d8a65e7f8c044fb026eed",
+        "uid2": "8d4efb63c1dc5e81091020ada9e609fccff3191af81f930073a0451713a605e4",
+        "uid3": "0ac430f013783d9b7b6298eb31947a5ae2659f9d5f1e5d08c602800d452ac66c",
+        "uid4": "55bffaf2a7cb21071e4d071e95193678ada3f81c2b09cd1c99e5cf2deb47b2c9",
+        "uid5": "copycat-relay"
+      },
+      "scored_at": 1797807474.593409
+    },
+    {
+      "round_id": "rnd_4367b98ac878",
+      "tasks": 128,
+      "default_rate": 0.1484375,
+      "invalid": {},
+      "miners": [
+        {
+          "miner_id": "uid0",
+          "brier": 0.06880786858108594,
+          "log_loss": 0.22991259163339886,
+          "pinball_days": 0.08532525573288943,
+          "mae_days": 24.98740625,
+          "ece": 0.051608710937499996,
+          "valid": true,
+          "commit_time": 0.08415217499714345,
+          "accuracy": 0.4007736948978346,
+          "originality": 1.0,
+          "dispersion": 0.2660006555721598,
+          "copy_score": 0.0,
+          "copied_from": null,
+          "score": 0.06437209233865124,
+          "weight": 0.40867919197892794,
+          "ema_weight": 0.370728535511864,
+          "strategy": "gbm",
+          "uid": 0
+        },
+        {
+          "miner_id": "uid1",
+          "brier": 0.07617583927059374,
+          "log_loss": 0.25458277052026945,
+          "pinball_days": 0.13003613872065195,
+          "mae_days": 45.135773437500006,
+          "ece": 0.06841618749999999,
+          "valid": true,
+          "commit_time": 0.08415428599982988,
+          "accuracy": 0.32410080029440835,
+          "originality": 1.0,
+          "dispersion": 0.25290870410096855,
+          "copy_score": 0.0,
+          "copied_from": null,
+          "score": 0.034043978712341404,
+          "weight": 0.11430570206475277,
+          "ema_weight": 0.11073371641831198,
+          "strategy": "weibull",
+          "uid": 1
+        },
+        {
+          "miner_id": "uid2",
+          "brier": 0.06724788057153125,
+          "log_loss": 0.22878826487562084,
+          "pinball_days": 0.12384633641739407,
+          "mae_days": 40.158804687499995,
+          "ece": 0.043172984374999994,
+          "valid": true,
+          "commit_time": 0.0841550329932943,
+          "accuracy": 0.37901109070802275,
+          "originality": 1.0,
+          "dispersion": 0.2674676286361512,
+          "copy_score": 0.0,
+          "copied_from": null,
+          "score": 0.054444718381029975,
+          "weight": 0.2923470974529447,
+          "ema_weight": 0.2813346032372455,
+          "strategy": "bayes",
+          "uid": 2
+        },
+        {
+          "miner_id": "uid3",
+          "brier": 0.08351571474541405,
+          "log_loss": 0.2723407755143402,
+          "pinball_days": 0.09315122491714008,
+          "mae_days": 26.767359374999998,
+          "ece": 0.051457445312499996,
+          "valid": true,
+          "commit_time": 0.08415580399741884,
+          "accuracy": 0.35107566876133756,
+          "originality": 1.0,
+          "dispersion": 0.27382413733855804,
+          "copy_score": 0.0,
+          "copied_from": null,
+          "score": 0.0432715244308567,
+          "weight": 0.18466800850337467,
+          "ema_weight": 0.23720314483257843,
+          "strategy": "noisy",
+          "uid": 3
+        },
+        {
+          "miner_id": "uid4",
+          "brier": 0.12919296874999997,
+          "log_loss": 0.4293283803096765,
+          "pinball_days": 0.23301306769844685,
+          "mae_days": 53.39296875000001,
+          "ece": 0.05281249999999996,
+          "valid": true,
+          "commit_time": 0.084156755998265,
+          "accuracy": 0.17282779265407092,
+          "originality": 0.0,
+          "dispersion": 5.551115123125783e-17,
+          "copy_score": 0.0,
+          "copied_from": null,
+          "score": 0.0,
+          "weight": 0.0,
+          "ema_weight": 0.0,
+          "strategy": "constant",
+          "uid": 4
+        },
+        {
+          "miner_id": "uid5",
+          "brier": 0.06861413886319531,
+          "log_loss": 0.2290552020681058,
+          "pinball_days": 0.08531134775364575,
+          "mae_days": 24.990960937500002,
+          "ece": 0.054079148437499995,
+          "valid": true,
+          "commit_time": 0.09211004700046033,
+          "accuracy": 0.3986770240727388,
+          "originality": 0.0,
+          "dispersion": 0.26580344782740306,
+          "copy_score": 1.0,
+          "copied_from": "uid0",
+          "score": 0.0,
+          "weight": 0.0,
+          "ema_weight": 0.0,
+          "strategy": "copycat",
+          "uid": 5
+        }
+      ],
+      "weights": {
+        "uid0": 0.40867919197892794,
+        "uid1": 0.11430570206475277,
+        "uid2": 0.2923470974529447,
+        "uid3": 0.18466800850337467,
+        "uid4": 0.0,
+        "uid5": 0.0
+      },
+      "ema_weights": {
+        "uid0": 0.370728535511864,
+        "uid1": 0.11073371641831198,
+        "uid2": 0.2813346032372455,
+        "uid3": 0.23720314483257843,
+        "uid4": 0.0,
+        "uid5": 0.0
+      },
+      "fingerprint": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "residual_similarity": [
+        [
+          1.0,
+          -0.4517,
+          -0.4892,
+          0.002,
+          -0.5427,
+          0.8239
+        ],
+        [
+          -0.4517,
+          1.0,
+          0.3305,
+          -0.2254,
+          0.1979,
+          -0.3174
+        ],
+        [
+          -0.4892,
+          0.3305,
+          1.0,
+          -0.252,
+          0.1042,
+          -0.2965
+        ],
+        [
+          0.002,
+          -0.2254,
+          -0.252,
+          1.0,
+          -0.2802,
+          -0.049
+        ],
+        [
+          -0.5427,
+          0.1979,
+          0.1042,
+          -0.2802,
+          1.0,
+          -0.404
+        ],
+        [
+          0.8239,
+          -0.3174,
+          -0.2965,
+          -0.049,
+          -0.404,
+          1.0
+        ]
+      ],
+      "ids": [
+        "uid0",
+        "uid1",
+        "uid2",
+        "uid3",
+        "uid4",
+        "uid5"
+      ],
+      "commit_times": {
+        "uid0": 0.08415217499714345,
+        "uid1": 0.08415428599982988,
+        "uid2": 0.0841550329932943,
+        "uid3": 0.08415580399741884,
+        "uid4": 0.084156755998265,
+        "uid5": 0.09211004700046033
+      },
+      "model_hashes": {
+        "uid0": "085cf22b44fa6e50dc681f6bfb372c465842f39fbaaa6503cd01e1c3c34ad429",
+        "uid1": "3f24c3c66d5bae3d365a2a2989fe75b29ac3f1bcdc0d8a65e7f8c044fb026eed",
+        "uid2": "8d4efb63c1dc5e81091020ada9e609fccff3191af81f930073a0451713a605e4",
+        "uid3": "0ac430f013783d9b7b6298eb31947a5ae2659f9d5f1e5d08c602800d452ac66c",
+        "uid4": "55bffaf2a7cb21071e4d071e95193678ada3f81c2b09cd1c99e5cf2deb47b2c9",
+        "uid5": "copycat-relay"
+      },
+      "scored_at": 1797807474.7283726
+    },
+    {
+      "round_id": "rnd_4714d40b3d86",
+      "tasks": 128,
+      "default_rate": 0.234375,
+      "invalid": {},
+      "miners": [
+        {
+          "miner_id": "uid0",
+          "brier": 0.11848555461171094,
+          "log_loss": 0.4040331425625021,
+          "pinball_days": 0.09476324138624154,
+          "mae_days": 26.703046875,
+          "ece": 0.0993359140625,
+          "valid": true,
+          "commit_time": 0.08935459099302534,
+          "accuracy": 0.38206376270377895,
+          "originality": 1.0,
+          "dispersion": 0.2763736870180951,
+          "copy_score": 0.0,
+          "copied_from": null,
+          "score": 0.05577088618588998,
+          "weight": 0.3127460274464815,
+          "ema_weight": 0.33014077986609625,
+          "strategy": "gbm",
+          "uid": 0
+        },
+        {
+          "miner_id": "uid1",
+          "brier": 0.12562353649015626,
+          "log_loss": 0.41544219127727744,
+          "pinball_days": 0.12115659061178141,
+          "mae_days": 34.02225,
+          "ece": 0.08446301562500001,
+          "valid": true,
+          "commit_time": 0.0893567219900433,
+          "accuracy": 0.358626339941769,
+          "originality": 1.0,
+          "dispersion": 0.24784338513267445,
+          "copy_score": 0.0,
+          "copied_from": null,
+          "score": 0.04612395627465502,
+          "weight": 0.213909372965939,
+          "ema_weight": 0.1829566760016509,
+          "strategy": "weibull",
+          "uid": 1
+        },
+        {
+          "miner_id": "uid2",
+          "brier": 0.12242486039981251,
+          "log_loss": 0.4048651895213762,
+          "pinball_days": 0.11974125194468395,
+          "mae_days": 32.717703125,
+          "ece": 0.086083578125,
+          "valid": true,
+          "commit_time": 0.08935747899522539,
+          "accuracy": 0.3644324151331159,
+          "originality": 1.0,
+          "dispersion": 0.27105210687933834,
+          "copy_score": 0.0,
+          "copied_from": null,
+          "score": 0.04840062809255549,
+          "weight": 0.23554761225439025,
+          "ema_weight": 0.24928370954924683,
+          "strategy": "bayes",
+          "uid": 2
+        },
+        {
+          "miner_id": "uid3",
+          "brier": 0.12855836686640626,
+          "log_loss": 0.4301455532740065,
+          "pinball_days": 0.0976622076852082,
+          "mae_days": 27.359562500000003,
+          "ece": 0.09608904687499999,
+          "valid": true,
+          "commit_time": 0.08935836500313599,
+          "accuracy": 0.3650101485411548,
+          "originality": 1.0,
+          "dispersion": 0.28851391407781657,
+          "copy_score": 0.0,
+          "copied_from": null,
+          "score": 0.04863118123096431,
+          "weight": 0.2377969873331893,
+          "ema_weight": 0.23761883458300603,
+          "strategy": "noisy",
+          "uid": 3
+        },
+        {
+          "miner_id": "uid4",
+          "brier": 0.18054062499999998,
+          "log_loss": 0.5477932317418936,
+          "pinball_days": 0.25443649970217935,
+          "mae_days": 48.537499999999994,
+          "ece": 0.03312500000000004,
+          "valid": true,
+          "commit_time": 0.0893590819905512,
+          "accuracy": 0.22693145065003537,
+          "originality": 0.0,
+          "dispersion": 5.551115123125783e-17,
+          "copy_score": 0.0,
+          "copied_from": null,
+          "score": 0.0,
+          "weight": 0.0,
+          "ema_weight": 0.0,
+          "strategy": "constant",
+          "uid": 4
+        },
+        {
+          "miner_id": "uid5",
+          "brier": 0.1185919940480625,
+          "log_loss": 0.40148509500999374,
+          "pinball_days": 0.09469251618940952,
+          "mae_days": 26.689226562500004,
+          "ece": 0.09901710937500001,
+          "valid": true,
+          "commit_time": 0.0968476220004959,
+          "accuracy": 0.38280583635437593,
+          "originality": 0.0,
+          "dispersion": 0.2762039968510377,
+          "copy_score": 1.0,
+          "copied_from": "uid0",
+          "score": 0.0,
+          "weight": 0.0,
+          "ema_weight": 0.0,
+          "strategy": "copycat",
+          "uid": 5
+        }
+      ],
+      "weights": {
+        "uid0": 0.3127460274464815,
+        "uid1": 0.213909372965939,
+        "uid2": 0.23554761225439025,
+        "uid3": 0.2377969873331893,
+        "uid4": 0.0,
+        "uid5": 0.0
+      },
+      "ema_weights": {
+        "uid0": 0.33014077986609625,
+        "uid1": 0.1829566760016509,
+        "uid2": 0.24928370954924683,
+        "uid3": 0.23761883458300603,
+        "uid4": 0.0,
+        "uid5": 0.0
+      },
+      "fingerprint": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "residual_similarity": [
+        [
+          1.0,
+          -0.5195,
+          -0.4537,
+          0.2089,
+          -0.6107,
+          0.8673
+        ],
+        [
+          -0.5195,
+          1.0,
+          0.4282,
+          -0.4927,
+          0.4296,
+          -0.436
+        ],
+        [
+          -0.4537,
+          0.4282,
+          1.0,
+          -0.3531,
+          0.2541,
+          -0.4569
+        ],
+        [
+          0.2089,
+          -0.4927,
+          -0.3531,
+          1.0,
+          -0.3443,
+          0.1683
+        ],
+        [
+          -0.6107,
+          0.4296,
+          0.2541,
+          -0.3443,
+          1.0,
+          -0.5001
+        ],
+        [
+          0.8673,
+          -0.436,
+          -0.4569,
+          0.1683,
+          -0.5001,
+          1.0
+        ]
+      ],
+      "ids": [
+        "uid0",
+        "uid1",
+        "uid2",
+        "uid3",
+        "uid4",
+        "uid5"
+      ],
+      "commit_times": {
+        "uid0": 0.08935459099302534,
+        "uid1": 0.0893567219900433,
+        "uid2": 0.08935747899522539,
+        "uid3": 0.08935836500313599,
+        "uid4": 0.0893590819905512,
+        "uid5": 0.0968476220004959
+      },
+      "model_hashes": {
+        "uid0": "085cf22b44fa6e50dc681f6bfb372c465842f39fbaaa6503cd01e1c3c34ad429",
+        "uid1": "3f24c3c66d5bae3d365a2a2989fe75b29ac3f1bcdc0d8a65e7f8c044fb026eed",
+        "uid2": "8d4efb63c1dc5e81091020ada9e609fccff3191af81f930073a0451713a605e4",
+        "uid3": "0ac430f013783d9b7b6298eb31947a5ae2659f9d5f1e5d08c602800d452ac66c",
+        "uid4": "55bffaf2a7cb21071e4d071e95193678ada3f81c2b09cd1c99e5cf2deb47b2c9",
+        "uid5": "copycat-relay"
+      },
+      "scored_at": 1797807474.8688972
+    },
+    {
+      "round_id": "rnd_5888a6b2731f",
+      "tasks": 128,
+      "default_rate": 0.2265625,
+      "invalid": {},
+      "miners": [
+        {
+          "miner_id": "uid0",
+          "brier": 0.07036774128783593,
+          "log_loss": 0.25067312343868076,
+          "pinball_days": 0.08961656633372353,
+          "mae_days": 26.297296875,
+          "ece": 0.04075539843749998,
+          "valid": true,
+          "commit_time": 0.09294514000066556,
+          "accuracy": 0.4023986957641083,
+          "originality": 1.0,
+          "dispersion": 0.3159270984813655,
+          "copy_score": 0.0,
+          "copied_from": null,
+          "score": 0.06515829225788954,
+          "weight": 0.5142422146924523,
+          "ema_weight": 0.45901178424454553,
+          "strategy": "gbm",
+          "uid": 0
+        },
+        {
+          "miner_id": "uid1",
+          "brier": 0.07560136720920313,
+          "log_loss": 0.2764222146991666,
+          "pinball_days": 0.1304713226313455,
+          "mae_days": 35.968281250000004,
+          "ece": 0.05103523437500001,
+          "valid": true,
+          "commit_time": 0.09294871400925331,
+          "accuracy": 0.33766147818354186,
+          "originality": 1.0,
+          "dispersion": 0.2833750484984481,
+          "copy_score": 0.0,
+          "copied_from": null,
+          "score": 0.03849856590338658,
+          "weight": 0.17952190287064865,
+          "ema_weight": 0.18055233480994934,
+          "strategy": "weibull",
+          "uid": 1
+        },
+        {
+          "miner_id": "uid2",
+          "brier": 0.07001297634260156,
+          "log_loss": 0.2502750898218624,
+          "pinball_days": 0.12614193634670537,
+          "mae_days": 35.109578125,
+          "ece": 0.07285722656249999,
+          "valid": true,
+          "commit_time": 0.0929500089987414,
+          "accuracy": 0.3344297931196661,
+          "originality": 1.0,
+          "dispersion": 0.30653715500358014,
+          "copy_score": 0.0,
+          "copied_from": null,
+          "score": 0.03740372717473467,
+          "weight": 0.16945644843860946,
+          "ema_weight": 0.19340462677180068,
+          "strategy": "bayes",
+          "uid": 2
+        },
+        {
+          "miner_id": "uid3",
+          "brier": 0.08424966022773438,
+          "log_loss": 0.2954470088862018,
+          "pinball_days": 0.09479609178641414,
+          "mae_days": 27.109429687499997,
+          "ece": 0.071500140625,
+          "valid": true,
+          "commit_time": 0.09295155899599195,
+          "accuracy": 0.32269983541361974,
+          "originality": 1.0,
+          "dispersion": 0.3166004882484474,
+          "copy_score": 0.0,
+          "copied_from": null,
+          "score": 0.03360440666527491,
+          "weight": 0.13677943399828962,
+          "ema_weight": 0.16703125417370457,
+          "strategy": "noisy",
+          "uid": 3
+        },
+        {
+          "miner_id": "uid4",
+          "brier": 0.17587265624999998,
+          "log_loss": 0.5370236997935103,
+          "pinball_days": 0.2503020646497903,
+          "mae_days": 58.73515625,
+          "ece": 0.025312500000000043,
+          "valid": true,
+          "commit_time": 0.09295320500677917,
+          "accuracy": 0.13522459733961553,
+          "originality": 0.0,
+          "dispersion": 5.551115123125783e-17,
+          "copy_score": 0.0,
+          "copied_from": null,
+          "score": 0.0,
+          "weight": 0.0,
+          "ema_weight": 0.0,
+          "strategy": "constant",
+          "uid": 4
+        },
+        {
+          "miner_id": "uid5",
+          "brier": 0.07050688713846874,
+          "log_loss": 0.24905893860056783,
+          "pinball_days": 0.08966158838691314,
+          "mae_days": 26.287054687500003,
+          "ece": 0.041181468749999985,
+          "valid": true,
+          "commit_time": 0.10138716200890485,
+          "accuracy": 0.40214791098497626,
+          "originality": 0.0,
+          "dispersion": 0.3154022578568718,
+          "copy_score": 1.0,
+          "copied_from": "uid0",
+          "score": 0.0,
+          "weight": 0.0,
+          "ema_weight": 0.0,
+          "strategy": "copycat",
+          "uid": 5
+        }
+      ],
+      "weights": {
+        "uid0": 0.5142422146924523,
+        "uid1": 0.17952190287064865,
+        "uid2": 0.16945644843860946,
+        "uid3": 0.13677943399828962,
+        "uid4": 0.0,
+        "uid5": 0.0
+      },
+      "ema_weights": {
+        "uid0": 0.45901178424454553,
+        "uid1": 0.18055233480994934,
+        "uid2": 0.19340462677180068,
+        "uid3": 0.16703125417370457,
+        "uid4": 0.0,
+        "uid5": 0.0
+      },
+      "fingerprint": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "residual_similarity": [
+        [
+          1.0,
+          -0.4703,
+          -0.3107,
+          0.1076,
+          -0.5372,
+          0.7506
+        ],
+        [
+          -0.4703,
+          1.0,
+          0.3261,
+          -0.4033,
+          0.3389,
+          -0.3769
+        ],
+        [
+          -0.3107,
+          0.3261,
+          1.0,
+          -0.3809,
+          -0.0549,
+          -0.2188
+        ],
+        [
+          0.1076,
+          -0.4033,
+          -0.3809,
+          1.0,
+          -0.1979,
+          0.0374
+        ],
+        [
+          -0.5372,
+          0.3389,
+          -0.0549,
+          -0.1979,
+          1.0,
+          -0.4076
+        ],
+        [
+          0.7506,
+          -0.3769,
+          -0.2188,
+          0.0374,
+          -0.4076,
+          1.0
+        ]
+      ],
+      "ids": [
+        "uid0",
+        "uid1",
+        "uid2",
+        "uid3",
+        "uid4",
+        "uid5"
+      ],
+      "commit_times": {
+        "uid0": 0.09294514000066556,
+        "uid1": 0.09294871400925331,
+        "uid2": 0.0929500089987414,
+        "uid3": 0.09295155899599195,
+        "uid4": 0.09295320500677917,
+        "uid5": 0.10138716200890485
+      },
+      "model_hashes": {
+        "uid0": "085cf22b44fa6e50dc681f6bfb372c465842f39fbaaa6503cd01e1c3c34ad429",
+        "uid1": "3f24c3c66d5bae3d365a2a2989fe75b29ac3f1bcdc0d8a65e7f8c044fb026eed",
+        "uid2": "8d4efb63c1dc5e81091020ada9e609fccff3191af81f930073a0451713a605e4",
+        "uid3": "0ac430f013783d9b7b6298eb31947a5ae2659f9d5f1e5d08c602800d452ac66c",
+        "uid4": "55bffaf2a7cb21071e4d071e95193678ada3f81c2b09cd1c99e5cf2deb47b2c9",
+        "uid5": "copycat-relay"
+      },
+      "scored_at": 1797807475.0081956
+    },
+    {
+      "round_id": "rnd_3d3a5993ccb7",
+      "tasks": 128,
+      "default_rate": 0.2421875,
+      "invalid": {},
+      "miners": [
+        {
+          "miner_id": "uid0",
+          "brier": 0.10237678844639844,
+          "log_loss": 0.3263136498107731,
+          "pinball_days": 0.09392788444606985,
+          "mae_days": 32.510625,
+          "ece": 0.0668489609375,
+          "valid": true,
+          "commit_time": 0.09395917299843859,
+          "accuracy": 0.37250634456429416,
+          "originality": 1.0,
+          "dispersion": 0.3054858314123988,
+          "copy_score": 0.0,
+          "copied_from": null,
+          "score": 0.05168934421383156,
+          "weight": 0.2703502470293399,
+          "ema_weight": 0.32694870819390154,
+          "strategy": "gbm",
+          "uid": 0
+        },
+        {
+          "miner_id": "uid1",
+          "brier": 0.09573746152064844,
+          "log_loss": 0.3202299923177021,
+          "pinball_days": 0.11604176416295298,
+          "mae_days": 33.64965625,
+          "ece": 0.04502849218749999,
+          "valid": true,
+          "commit_time": 0.09396132599795237,
+          "accuracy": 0.3851019879808801,
+          "originality": 1.0,
+          "dispersion": 0.269761166843717,
+          "copy_score": 0.0,
+          "copied_from": null,
+          "score": 0.057111988520246904,
+          "weight": 0.33004965984424733,
+          "ema_weight": 0.2852004623339579,
+          "strategy": "weibull",
+          "uid": 1
+        },
+        {
+          "miner_id": "uid2",
+          "brier": 0.09575629292604687,
+          "log_loss": 0.31181921134840007,
+          "pinball_days": 0.11554081806656191,
+          "mae_days": 33.9023046875,
+          "ece": 0.07794117187499999,
+          "valid": true,
+          "commit_time": 0.09396233300503809,
+          "accuracy": 0.356218710705716,
+          "originality": 1.0,
+          "dispersion": 0.29105408748908385,
+          "copy_score": 0.0,
+          "copied_from": null,
+          "score": 0.04520122265757089,
+          "weight": 0.20674027554747784,
+          "ema_weight": 0.20273958091477468,
+          "strategy": "bayes",
+          "uid": 2
+        },
+        {
+          "miner_id": "uid3",
+          "brier": 0.11344758382938282,
+          "log_loss": 0.38009343432468395,
+          "pinball_days": 0.10246044013277229,
+          "mae_days": 32.1669921875,
+          "ece": 0.0506356640625,
+          "valid": true,
+          "commit_time": 0.09396323299733922,
+          "accuracy": 0.35211633342038245,
+          "originality": 1.0,
+          "dispersion": 0.3036301288919141,
+          "copy_score": 0.0,
+          "copied_from": null,
+          "score": 0.043657464821270316,
+          "weight": 0.1928598175789351,
+          "ema_weight": 0.18511124855736594,
+          "strategy": "noisy",
+          "uid": 3
+        },
+        {
+          "miner_id": "uid4",
+          "brier": 0.18520859374999998,
+          "log_loss": 0.558562763690277,
+          "pinball_days": 0.2652921459405673,
+          "mae_days": 62.95390625,
+          "ece": 0.04093750000000004,
+          "valid": true,
+          "commit_time": 0.09396420800476335,
+          "accuracy": 0.16977907808945,
+          "originality": 0.0,
+          "dispersion": 5.551115123125783e-17,
+          "copy_score": 0.0,
+          "copied_from": null,
+          "score": 0.0,
+          "weight": 0.0,
+          "ema_weight": 0.0,
+          "strategy": "constant",
+          "uid": 4
+        },
+        {
+          "miner_id": "uid5",
+          "brier": 0.10259157596846094,
+          "log_loss": 0.32931409316278315,
+          "pinball_days": 0.0939288917183535,
+          "mae_days": 32.5049453125,
+          "ece": 0.06489844531250001,
+          "valid": true,
+          "commit_time": 0.10158286300429609,
+          "accuracy": 0.3732672991364884,
+          "originality": 0.0,
+          "dispersion": 0.3055832931881051,
+          "copy_score": 1.0,
+          "copied_from": "uid0",
+          "score": 0.0,
+          "weight": 0.0,
+          "ema_weight": 0.0,
+          "strategy": "copycat",
+          "uid": 5
+        }
+      ],
+      "weights": {
+        "uid0": 0.2703502470293399,
+        "uid1": 0.33004965984424733,
+        "uid2": 0.20674027554747784,
+        "uid3": 0.1928598175789351,
+        "uid4": 0.0,
+        "uid5": 0.0
+      },
+      "ema_weights": {
+        "uid0": 0.32694870819390154,
+        "uid1": 0.2852004623339579,
+        "uid2": 0.20273958091477468,
+        "uid3": 0.18511124855736594,
+        "uid4": 0.0,
+        "uid5": 0.0
+      },
+      "fingerprint": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "residual_similarity": [
+        [
+          1.0,
+          -0.4756,
+          -0.3007,
+          0.0937,
+          -0.5718,
+          0.9425
+        ],
+        [
+          -0.4756,
+          1.0,
+          0.372,
+          -0.4221,
+          0.3434,
+          -0.4183
+        ],
+        [
+          -0.3007,
+          0.372,
+          1.0,
+          -0.4577,
+          0.2252,
+          -0.2495
+        ],
+        [
+          0.0937,
+          -0.4221,
+          -0.4577,
+          1.0,
+          -0.2845,
+          0.0158
+        ],
+        [
+          -0.5718,
+          0.3434,
+          0.2252,
+          -0.2845,
+          1.0,
+          -0.5031
+        ],
+        [
+          0.9425,
+          -0.4183,
+          -0.2495,
+          0.0158,
+          -0.5031,
+          1.0
+        ]
+      ],
+      "ids": [
+        "uid0",
+        "uid1",
+        "uid2",
+        "uid3",
+        "uid4",
+        "uid5"
+      ],
+      "commit_times": {
+        "uid0": 0.09395917299843859,
+        "uid1": 0.09396132599795237,
+        "uid2": 0.09396233300503809,
+        "uid3": 0.09396323299733922,
+        "uid4": 0.09396420800476335,
+        "uid5": 0.10158286300429609
+      },
+      "model_hashes": {
+        "uid0": "085cf22b44fa6e50dc681f6bfb372c465842f39fbaaa6503cd01e1c3c34ad429",
+        "uid1": "3f24c3c66d5bae3d365a2a2989fe75b29ac3f1bcdc0d8a65e7f8c044fb026eed",
+        "uid2": "8d4efb63c1dc5e81091020ada9e609fccff3191af81f930073a0451713a605e4",
+        "uid3": "0ac430f013783d9b7b6298eb31947a5ae2659f9d5f1e5d08c602800d452ac66c",
+        "uid4": "55bffaf2a7cb21071e4d071e95193678ada3f81c2b09cd1c99e5cf2deb47b2c9",
+        "uid5": "copycat-relay"
+      },
+      "scored_at": 1797807475.1388583
+    },
+    {
+      "round_id": "rnd_f9efe9039c14",
+      "tasks": 128,
+      "default_rate": 0.2265625,
+      "invalid": {},
+      "miners": [
+        {
+          "miner_id": "uid0",
+          "brier": 0.08482249555653906,
+          "log_loss": 0.30455834500610446,
+          "pinball_days": 0.08595025976682348,
+          "mae_days": 24.5968984375,
+          "ece": 0.0559561171875,
+          "valid": true,
+          "commit_time": 0.08339996599534061,
+          "accuracy": 0.37463759953063364,
+          "originality": 1.0,
+          "dispersion": 0.29185091123659324,
+          "copy_score": 0.0,
+          "copied_from": null,
+          "score": 0.052581635005253244,
+          "weight": 0.28179496696584183,
+          "ema_weight": 0.29534108933425973,
+          "strategy": "gbm",
+          "uid": 0
+        },
+        {
+          "miner_id": "uid1",
+          "brier": 0.0941040671285703,
+          "log_loss": 0.32205170695104957,
+          "pinball_days": 0.10987839849972254,
+          "mae_days": 32.552125000000004,
+          "ece": 0.048229460937499996,
+          "valid": true,
+          "commit_time": 0.08340205099375453,
+          "accuracy": 0.3419143003083846,
+          "originality": 1.0,
+          "dispersion": 0.2626231822757894,
+          "copy_score": 0.0,
+          "copied_from": null,
+          "score": 0.03997162419857278,
+          "weight": 0.16284283364552826,
+          "ema_weight": 0.19955012225205715,
+          "strategy": "weibull",
+          "uid": 1
+        },
+        {
+          "miner_id": "uid2",
+          "brier": 0.08408494146864844,
+          "log_loss": 0.2933401955804758,
+          "pinball_days": 0.10538861078786214,
+          "mae_days": 30.7151015625,
+          "ece": 0.0431971328125,
+          "valid": true,
+          "commit_time": 0.08340271099586971,
+          "accuracy": 0.3744178471823265,
+          "originality": 1.0,
+          "dispersion": 0.28356955018473956,
+          "copy_score": 0.0,
+          "copied_from": null,
+          "score": 0.052489160347392316,
+          "weight": 0.2808046600485601,
+          "ema_weight": 0.25738513630842447,
+          "strategy": "bayes",
+          "uid": 2
+        },
+        {
+          "miner_id": "uid3",
+          "brier": 0.08624414549519532,
+          "log_loss": 0.29949762492547316,
+          "pinball_days": 0.08867759399848814,
+          "mae_days": 24.977539062500004,
+          "ece": 0.05446614843750002,
+          "valid": true,
+          "commit_time": 0.08340333499654662,
+          "accuracy": 0.3730165082210433,
+          "originality": 1.0,
+          "dispersion": 0.3050619522287308,
+          "copy_score": 0.0,
+          "copied_from": null,
+          "score": 0.05190200762181251,
+          "weight": 0.27455753934006977,
+          "ema_weight": 0.2477236521052586,
+          "strategy": "noisy",
+          "uid": 3
+        },
+        {
+          "miner_id": "uid4",
+          "brier": 0.17587265624999998,
+          "log_loss": 0.5370236997935103,
+          "pinball_days": 0.2193197597126944,
+          "mae_days": 50.71171875,
+          "ece": 0.025312500000000043,
+          "valid": true,
+          "commit_time": 0.08340396100538783,
+          "accuracy": 0.16544803284134801,
+          "originality": 0.0,
+          "dispersion": 5.551115123125783e-17,
+          "copy_score": 0.0,
+          "copied_from": null,
+          "score": 0.0,
+          "weight": 0.0,
+          "ema_weight": 0.0,
+          "strategy": "constant",
+          "uid": 4
+        },
+        {
+          "miner_id": "uid5",
+          "brier": 0.08488651715148438,
+          "log_loss": 0.3047365571819459,
+          "pinball_days": 0.08594420004458002,
+          "mae_days": 24.6247890625,
+          "ece": 0.055915828125000004,
+          "valid": true,
+          "commit_time": 0.09089588299684692,
+          "accuracy": 0.3745346579865653,
+          "originality": 0.0,
+          "dispersion": 0.29158114158656684,
+          "copy_score": 1.0,
+          "copied_from": "uid0",
+          "score": 0.0,
+          "weight": 0.0,
+          "ema_weight": 0.0,
+          "strategy": "copycat",
+          "uid": 5
+        }
+      ],
+      "weights": {
+        "uid0": 0.28179496696584183,
+        "uid1": 0.16284283364552826,
+        "uid2": 0.2808046600485601,
+        "uid3": 0.27455753934006977,
+        "uid4": 0.0,
+        "uid5": 0.0
+      },
+      "ema_weights": {
+        "uid0": 0.29534108933425973,
+        "uid1": 0.19955012225205715,
+        "uid2": 0.25738513630842447,
+        "uid3": 0.2477236521052586,
+        "uid4": 0.0,
+        "uid5": 0.0
+      },
+      "fingerprint": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "residual_similarity": [
+        [
+          1.0,
+          -0.5957,
+          -0.4485,
+          0.2192,
+          -0.6469,
+          0.7656
+        ],
+        [
+          -0.5957,
+          1.0,
+          0.3981,
+          -0.4194,
+          0.4671,
+          -0.4967
+        ],
+        [
+          -0.4485,
+          0.3981,
+          1.0,
+          -0.43,
+          0.2459,
+          -0.482
+        ],
+        [
+          0.2192,
+          -0.4194,
+          -0.43,
+          1.0,
+          -0.4526,
+          0.2444
+        ],
+        [
+          -0.6469,
+          0.4671,
+          0.2459,
+          -0.4526,
+          1.0,
+          -0.5816
+        ],
+        [
+          0.7656,
+          -0.4967,
+          -0.482,
+          0.2444,
+          -0.5816,
+          1.0
+        ]
+      ],
+      "ids": [
+        "uid0",
+        "uid1",
+        "uid2",
+        "uid3",
+        "uid4",
+        "uid5"
+      ],
+      "commit_times": {
+        "uid0": 0.08339996599534061,
+        "uid1": 0.08340205099375453,
+        "uid2": 0.08340271099586971,
+        "uid3": 0.08340333499654662,
+        "uid4": 0.08340396100538783,
+        "uid5": 0.09089588299684692
+      },
+      "model_hashes": {
+        "uid0": "085cf22b44fa6e50dc681f6bfb372c465842f39fbaaa6503cd01e1c3c34ad429",
+        "uid1": "3f24c3c66d5bae3d365a2a2989fe75b29ac3f1bcdc0d8a65e7f8c044fb026eed",
+        "uid2": "8d4efb63c1dc5e81091020ada9e609fccff3191af81f930073a0451713a605e4",
+        "uid3": "0ac430f013783d9b7b6298eb31947a5ae2659f9d5f1e5d08c602800d452ac66c",
+        "uid4": "55bffaf2a7cb21071e4d071e95193678ada3f81c2b09cd1c99e5cf2deb47b2c9",
+        "uid5": "copycat-relay"
+      },
+      "scored_at": 1797807475.2839322
+    },
+    {
+      "round_id": "rnd_78bc1446a605",
+      "tasks": 128,
+      "default_rate": 0.203125,
+      "invalid": {},
+      "miners": [
+        {
+          "miner_id": "uid0",
+          "brier": 0.058657363436796874,
+          "log_loss": 0.20717594957695457,
+          "pinball_days": 0.07951954306358394,
+          "mae_days": 23.0015,
+          "ece": 0.056281718749999994,
+          "valid": true,
+          "commit_time": 0.08728679599880707,
+          "accuracy": 0.3872009674040562,
+          "originality": 1.0,
+          "dispersion": 0.305328483729591,
+          "copy_score": 0.0,
+          "copied_from": null,
+          "score": 0.05805094595987991,
+          "weight": 0.3900173925842606,
+          "ema_weight": 0.36161450160926034,
+          "strategy": "gbm",
+          "uid": 0
+        },
+        {
+          "miner_id": "uid1",
+          "brier": 0.06055311749742188,
+          "log_loss": 0.21629800156989532,
+          "pinball_days": 0.11862761093714098,
+          "mae_days": 31.0617265625,
+          "ece": 0.059763250000000004,
+          "valid": true,
+          "commit_time": 0.08728958400024567,
+          "accuracy": 0.3405670321939715,
+          "originality": 1.0,
+          "dispersion": 0.27796837486226617,
+          "copy_score": 0.0,
+          "copied_from": null,
+          "score": 0.03950097490320381,
+          "weight": 0.18058472038313453,
+          "ema_weight": 0.18627434094381132,
+          "strategy": "weibull",
+          "uid": 1
+        },
+        {
+          "miner_id": "uid2",
+          "brier": 0.058791974875562494,
+          "log_loss": 0.2091875567417445,
+          "pinball_days": 0.11592202416392686,
+          "mae_days": 29.5563359375,
+          "ece": 0.04707729687500001,
+          "valid": true,
+          "commit_time": 0.08729077900352422,
+          "accuracy": 0.3625936682217468,
+          "originality": 1.0,
+          "dispersion": 0.299943911932752,
+          "copy_score": 0.0,
+          "copied_from": null,
+          "score": 0.04767170093655122,
+          "weight": 0.26301872501098117,
+          "ema_weight": 0.2613286484002142,
+          "strategy": "bayes",
+          "uid": 2
+        },
+        {
+          "miner_id": "uid3",
+          "brier": 0.07566803988884374,
+          "log_loss": 0.25434247074399086,
+          "pinball_days": 0.08723864826215044,
+          "mae_days": 24.6422265625,
+          "ece": 0.045334515625,
+          "valid": true,
+          "commit_time": 0.0872919940011343,
+          "accuracy": 0.3359481547870913,
+          "originality": 1.0,
+          "dispersion": 0.29980238995410685,
+          "copy_score": 0.0,
+          "copied_from": null,
+          "score": 0.03791549935782053,
+          "weight": 0.16637916202162373,
+          "ema_weight": 0.19078250904671423,
+          "strategy": "noisy",
+          "uid": 3
+        },
+        {
+          "miner_id": "uid4",
+          "brier": 0.16186874999999998,
+          "log_loss": 0.5047151039483602,
+          "pinball_days": 0.2446069289187458,
+          "mae_days": 51.60078125,
+          "ece": 0.0018750000000000433,
+          "valid": true,
+          "commit_time": 0.08729308200418018,
+          "accuracy": 0.11647934573344465,
+          "originality": 0.0,
+          "dispersion": 5.551115123125783e-17,
+          "copy_score": 0.0,
+          "copied_from": null,
+          "score": 0.0,
+          "weight": 0.0,
+          "ema_weight": 0.0,
+          "strategy": "constant",
+          "uid": 4
+        },
+        {
+          "miner_id": "uid5",
+          "brier": 0.05860987602960937,
+          "log_loss": 0.2066237328525604,
+          "pinball_days": 0.07956517827422785,
+          "mae_days": 23.011429687499998,
+          "ece": 0.05488140625000001,
+          "valid": true,
+          "commit_time": 0.09861272700072732,
+          "accuracy": 0.38911667345679707,
+          "originality": 0.0,
+          "dispersion": 0.3055314540029987,
+          "copy_score": 1.0,
+          "copied_from": "uid0",
+          "score": 0.0,
+          "weight": 0.0,
+          "ema_weight": 0.0,
+          "strategy": "copycat",
+          "uid": 5
+        }
+      ],
+      "weights": {
+        "uid0": 0.3900173925842606,
+        "uid1": 0.18058472038313453,
+        "uid2": 0.26301872501098117,
+        "uid3": 0.16637916202162373,
+        "uid4": 0.0,
+        "uid5": 0.0
+      },
+      "ema_weights": {
+        "uid0": 0.36161450160926034,
+        "uid1": 0.18627434094381132,
+        "uid2": 0.2613286484002142,
+        "uid3": 0.19078250904671423,
+        "uid4": 0.0,
+        "uid5": 0.0
+      },
+      "fingerprint": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "residual_similarity": [
+        [
+          1.0,
+          -0.4761,
+          -0.2231,
+          -0.0306,
+          -0.5836,
+          0.6862
+        ],
+        [
+          -0.4761,
+          1.0,
+          0.2894,
+          -0.2569,
+          0.3083,
+          -0.3982
+        ],
+        [
+          -0.2231,
+          0.2894,
+          1.0,
+          -0.2957,
+          0.1133,
+          -0.392
+        ],
+        [
+          -0.0306,
+          -0.2569,
+          -0.2957,
+          1.0,
+          -0.2686,
+          0.1209
+        ],
+        [
+          -0.5836,
+          0.3083,
+          0.1133,
+          -0.2686,
+          1.0,
+          -0.5379
+        ],
+        [
+          0.6862,
+          -0.3982,
+          -0.392,
+          0.1209,
+          -0.5379,
+          1.0
+        ]
+      ],
+      "ids": [
+        "uid0",
+        "uid1",
+        "uid2",
+        "uid3",
+        "uid4",
+        "uid5"
+      ],
+      "commit_times": {
+        "uid0": 0.08728679599880707,
+        "uid1": 0.08728958400024567,
+        "uid2": 0.08729077900352422,
+        "uid3": 0.0872919940011343,
+        "uid4": 0.08729308200418018,
+        "uid5": 0.09861272700072732
+      },
+      "model_hashes": {
+        "uid0": "085cf22b44fa6e50dc681f6bfb372c465842f39fbaaa6503cd01e1c3c34ad429",
+        "uid1": "3f24c3c66d5bae3d365a2a2989fe75b29ac3f1bcdc0d8a65e7f8c044fb026eed",
+        "uid2": "8d4efb63c1dc5e81091020ada9e609fccff3191af81f930073a0451713a605e4",
+        "uid3": "0ac430f013783d9b7b6298eb31947a5ae2659f9d5f1e5d08c602800d452ac66c",
+        "uid4": "55bffaf2a7cb21071e4d071e95193678ada3f81c2b09cd1c99e5cf2deb47b2c9",
+        "uid5": "copycat-relay"
+      },
+      "scored_at": 1797807475.4936035
+    },
+    {
+      "round_id": "rnd_223561195de8",
+      "tasks": 128,
+      "default_rate": 0.1328125,
+      "invalid": {},
+      "miners": [
+        {
+          "miner_id": "uid0",
+          "brier": 0.058828334054593756,
+          "log_loss": 0.19725436563943233,
+          "pinball_days": 0.07794612477620295,
+          "mae_days": 19.10146875,
+          "ece": 0.068646578125,
+          "valid": true,
+          "commit_time": 0.16238402800809126,
+          "accuracy": 0.3902513783151978,
+          "originality": 1.0,
+          "dispersion": 0.28877052303616124,
+          "copy_score": 0.0,
+          "copied_from": null,
+          "score": 0.059433777874646716,
+          "weight": 0.36353935692921585,
+          "ema_weight": 0.3629619003332292,
+          "strategy": "gbm",
+          "uid": 0
+        },
+        {
+          "miner_id": "uid1",
+          "brier": 0.06040967589414062,
+          "log_loss": 0.20559553085349624,
+          "pinball_days": 0.10418080636678081,
+          "mae_days": 25.8226796875,
+          "ece": 0.084659984375,
+          "valid": true,
+          "commit_time": 0.16238627200073097,
+          "accuracy": 0.3451957982725649,
+          "originality": 1.0,
+          "dispersion": 0.25335451066787196,
+          "copy_score": 0.0,
+          "copied_from": null,
+          "score": 0.04113357935443969,
+          "weight": 0.17413167036836866,
+          "ema_weight": 0.17777447154100148,
+          "strategy": "weibull",
+          "uid": 1
+        },
+        {
+          "miner_id": "uid2",
+          "brier": 0.05425161725996875,
+          "log_loss": 0.18522297766596713,
+          "pinball_days": 0.10125925444759006,
+          "mae_days": 25.141375,
+          "ece": 0.07701520312500001,
+          "valid": true,
+          "commit_time": 0.16238714099745266,
+          "accuracy": 0.3760137506947185,
+          "originality": 1.0,
+          "dispersion": 0.2801508198772271,
+          "copy_score": 0.0,
+          "copied_from": null,
+          "score": 0.05316320826793621,
+          "weight": 0.2908754876096855,
+          "ema_weight": 0.2820114358468441,
+          "strategy": "bayes",
+          "uid": 2
+        },
+        {
+          "miner_id": "uid3",
+          "brier": 0.06604902628877343,
+          "log_loss": 0.23574710935243354,
+          "pinball_days": 0.09074731205096016,
+          "mae_days": 21.51615625,
+          "ece": 0.0695399765625,
+          "valid": true,
+          "commit_time": 0.16238810800132342,
+          "accuracy": 0.344305208617434,
+          "originality": 1.0,
+          "dispersion": 0.2941909046174395,
+          "copy_score": 0.0,
+          "copied_from": null,
+          "score": 0.040816031662462664,
+          "weight": 0.17145348509272992,
+          "ema_weight": 0.17725219227892522,
+          "strategy": "noisy",
+          "uid": 3
+        },
+        {
+          "miner_id": "uid4",
+          "brier": 0.11985703125,
+          "log_loss": 0.40778931641290983,
+          "pinball_days": 0.23536298837144046,
+          "mae_days": 43.365624999999994,
+          "ece": 0.06843749999999996,
+          "valid": true,
+          "commit_time": 0.16238917299779132,
+          "accuracy": 0.13963325606448848,
+          "originality": 0.0,
+          "dispersion": 5.551115123125783e-17,
+          "copy_score": 0.0,
+          "copied_from": null,
+          "score": 0.0,
+          "weight": 0.0,
+          "ema_weight": 0.0,
+          "strategy": "constant",
+          "uid": 4
+        },
+        {
+          "miner_id": "uid5",
+          "brier": 0.05912248879690625,
+          "log_loss": 0.19787374946235547,
+          "pinball_days": 0.07793879562391803,
+          "mae_days": 19.111476562500002,
+          "ece": 0.06068190625000001,
+          "valid": true,
+          "commit_time": 0.17006957400008105,
+          "accuracy": 0.3960779816031887,
+          "originality": 0.0,
+          "dispersion": 0.2892175655485804,
+          "copy_score": 1.0,
+          "copied_from": "uid0",
+          "score": 0.0,
+          "weight": 0.0,
+          "ema_weight": 0.0,
+          "strategy": "copycat",
+          "uid": 5
+        }
+      ],
+      "weights": {
+        "uid0": 0.36353935692921585,
+        "uid1": 0.17413167036836866,
+        "uid2": 0.2908754876096855,
+        "uid3": 0.17145348509272992,
+        "uid4": 0.0,
+        "uid5": 0.0
+      },
+      "ema_weights": {
+        "uid0": 0.3629619003332292,
+        "uid1": 0.17777447154100148,
+        "uid2": 0.2820114358468441,
+        "uid3": 0.17725219227892522,
+        "uid4": 0.0,
+        "uid5": 0.0
+      },
+      "fingerprint": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "residual_similarity": [
+        [
+          1.0,
+          -0.6152,
+          -0.58,
+          0.1921,
+          -0.6434,
+          0.6745
+        ],
+        [
+          -0.6152,
+          1.0,
+          0.3648,
+          -0.4453,
+          0.3867,
+          -0.4483
+        ],
+        [
+          -0.58,
+          0.3648,
+          1.0,
+          -0.3527,
+          0.3482,
+          -0.4932
+        ],
+        [
+          0.1921,
+          -0.4453,
+          -0.3527,
+          1.0,
+          -0.2678,
+          0.2094
+        ],
+        [
+          -0.6434,
+          0.3867,
+          0.3482,
+          -0.2678,
+          1.0,
+          -0.5435
+        ],
+        [
+          0.6745,
+          -0.4483,
+          -0.4932,
+          0.2094,
+          -0.5435,
+          1.0
+        ]
+      ],
+      "ids": [
+        "uid0",
+        "uid1",
+        "uid2",
+        "uid3",
+        "uid4",
+        "uid5"
+      ],
+      "commit_times": {
+        "uid0": 0.16238402800809126,
+        "uid1": 0.16238627200073097,
+        "uid2": 0.16238714099745266,
+        "uid3": 0.16238810800132342,
+        "uid4": 0.16238917299779132,
+        "uid5": 0.17006957400008105
+      },
+      "model_hashes": {
+        "uid0": "085cf22b44fa6e50dc681f6bfb372c465842f39fbaaa6503cd01e1c3c34ad429",
+        "uid1": "3f24c3c66d5bae3d365a2a2989fe75b29ac3f1bcdc0d8a65e7f8c044fb026eed",
+        "uid2": "8d4efb63c1dc5e81091020ada9e609fccff3191af81f930073a0451713a605e4",
+        "uid3": "0ac430f013783d9b7b6298eb31947a5ae2659f9d5f1e5d08c602800d452ac66c",
+        "uid4": "55bffaf2a7cb21071e4d071e95193678ada3f81c2b09cd1c99e5cf2deb47b2c9",
+        "uid5": "copycat-relay"
+      },
+      "scored_at": 1797807475.4986768
+    }
+  ],
+  "latest_weights": {
+    "uid0": 0.3629619003332292,
+    "uid1": 0.17777447154100148,
+    "uid2": 0.2820114358468441,
+    "uid3": 0.17725219227892522,
+    "uid4": 0.0,
+    "uid5": 0.0
+  },
+  "sample_quotes": [
+    {
+      "packet": {
+        "product": "invoice",
+        "face_value": 38664.32,
+        "currency": "NGN",
+        "tenor_days": 45,
+        "sector": "technology",
+        "obligor_revenue_kusd": 2192.0,
+        "obligor_leverage": 1.532,
+        "obligor_current_ratio": 2.629,
+        "obligor_dso_days": 51.2,
+        "aging_current": 0.6667000000000001,
+        "aging_1_30": 0.1694,
+        "aging_31_60": 0.0928,
+        "aging_61_90": 0.0686,
+        "aging_90_plus": 0.0025,
+        "historical_on_time_ratio": 0.5791,
+        "prior_defaults": 2,
+        "relationship_months": 37,
+        "collateral_coverage": 0.218
+      },
+      "quotes": {
+        "uid0": {
+          "packet_id": "rcv_010581",
+          "default_probability": 0.021116,
+          "expected_days_to_pay": 45.846,
+          "fair_discount_bps": 216.32,
+          "ci_low": 0.007291,
+          "ci_high": 0.059589,
+          "model_commitment_hash": "085cf22b44fa6e50dc681f6bfb372c465842f39fbaaa6503cd01e1c3c34ad429"
+        },
+        "uid1": {
+          "packet_id": "rcv_010581",
+          "default_probability": 0.033473,
+          "expected_days_to_pay": 45.993,
+          "fair_discount_bps": 295.39,
+          "ci_low": 0.0,
+          "ci_high": 0.070585,
+          "model_commitment_hash": "3f24c3c66d5bae3d365a2a2989fe75b29ac3f1bcdc0d8a65e7f8c044fb026eed"
+        },
+        "uid2": {
+          "packet_id": "rcv_010581",
+          "default_probability": 0.053076,
+          "expected_days_to_pay": 49.09,
+          "fair_discount_bps": 425.94,
+          "ci_low": 0.046145,
+          "ci_high": 0.060982,
+          "model_commitment_hash": "8d4efb63c1dc5e81091020ada9e609fccff3191af81f930073a0451713a605e4"
+        },
+        "uid3": {
+          "packet_id": "rcv_010581",
+          "default_probability": 0.011294,
+          "expected_days_to_pay": 52.404,
+          "fair_discount_bps": 165.35,
+          "ci_low": 0.0,
+          "ci_high": 0.097331,
+          "model_commitment_hash": "0ac430f013783d9b7b6298eb31947a5ae2659f9d5f1e5d08c602800d452ac66c"
+        },
+        "uid4": {
+          "packet_id": "rcv_010581",
+          "default_probability": 0.20125,
+          "expected_days_to_pay": 61.1,
+          "fair_discount_bps": 1392.36,
+          "ci_low": 0.10125,
+          "ci_high": 0.30125,
+          "model_commitment_hash": "55bffaf2a7cb21071e4d071e95193678ada3f81c2b09cd1c99e5cf2deb47b2c9"
+        },
+        "uid5": {
+          "packet_id": "rcv_010581",
+          "default_probability": 0.020336,
+          "expected_days_to_pay": 45.929,
+          "fair_discount_bps": 216.32,
+          "ci_low": 0.007291,
+          "ci_high": 0.059589,
+          "model_commitment_hash": "copycat-relay"
+        }
+      },
+      "outcome": {
+        "defaulted": 0,
+        "days_to_pay": 47.3
+      }
+    },
+    {
+      "packet": {
+        "product": "collateralized_debt",
+        "face_value": 234723.05,
+        "currency": "NGN",
+        "tenor_days": 60,
+        "sector": "retail",
+        "obligor_revenue_kusd": 2157.0,
+        "obligor_leverage": 1.815,
+        "obligor_current_ratio": 3.119,
+        "obligor_dso_days": 48.7,
+        "aging_current": 0.914109,
+        "aging_1_30": 0.078692,
+        "aging_31_60": 0.0006,
+        "aging_61_90": 0.006599,
+        "aging_90_plus": 0.0,
+        "historical_on_time_ratio": 0.9189,
+        "prior_defaults": 0,
+        "relationship_months": 69,
+        "collateral_coverage": 0.879
+      },
+      "quotes": {
+        "uid0": {
+          "packet_id": "rcv_009069",
+          "default_probability": 0.01809,
+          "expected_days_to_pay": 53.388,
+          "fair_discount_bps": 169.2,
+          "ci_low": 0.006233,
+          "ci_high": 0.051337,
+          "model_commitment_hash": "085cf22b44fa6e50dc681f6bfb372c465842f39fbaaa6503cd01e1c3c34ad429"
+        },
+        "uid1": {
+          "packet_id": "rcv_009069",
+          "default_probability": 0.005466,
+          "expected_days_to_pay": 41.346,
+          "fair_discount_bps": 96.03,
+          "ci_low": 0.0,
+          "ci_high": 0.035784,
+          "model_commitment_hash": "3f24c3c66d5bae3d365a2a2989fe75b29ac3f1bcdc0d8a65e7f8c044fb026eed"
+        },
+        "uid2": {
+          "packet_id": "rcv_009069",
+          "default_probability": 0.008781,
+          "expected_days_to_pay": 46.504,
+          "fair_discount_bps": 118.8,
+          "ci_low": 0.007635,
+          "ci_high": 0.010098,
+          "model_commitment_hash": "8d4efb63c1dc5e81091020ada9e609fccff3191af81f930073a0451713a605e4"
+        },
+        "uid3": {
+          "packet_id": "rcv_009069",
+          "default_probability": 0.077287,
+          "expected_days_to_pay": 44.419,
+          "fair_discount_bps": 395.78,
+          "ci_low": 0.0,
+          "ci_high": 0.105818,
+          "model_commitment_hash": "0ac430f013783d9b7b6298eb31947a5ae2659f9d5f1e5d08c602800d452ac66c"
+        },
+        "uid4": {
+          "packet_id": "rcv_009069",
+          "default_probability": 0.20125,
+          "expected_days_to_pay": 61.1,
+          "fair_discount_bps": 933.42,
+          "ci_low": 0.10125,
+          "ci_high": 0.30125,
+          "model_commitment_hash": "55bffaf2a7cb21071e4d071e95193678ada3f81c2b09cd1c99e5cf2deb47b2c9"
+        },
+        "uid5": {
+          "packet_id": "rcv_009069",
+          "default_probability": 0.019973,
+          "expected_days_to_pay": 53.305,
+          "fair_discount_bps": 169.2,
+          "ci_low": 0.006233,
+          "ci_high": 0.051337,
+          "model_commitment_hash": "copycat-relay"
+        }
+      },
+      "outcome": {
+        "defaulted": 0,
+        "days_to_pay": 56.0
+      }
+    },
+    {
+      "packet": {
+        "product": "collateralized_debt",
+        "face_value": 29823.16,
+        "currency": "USD",
+        "tenor_days": 30,
+        "sector": "technology",
+        "obligor_revenue_kusd": 2092.8,
+        "obligor_leverage": 2.061,
+        "obligor_current_ratio": 1.577,
+        "obligor_dso_days": 39.1,
+        "aging_current": 0.9245,
+        "aging_1_30": 0.0609,
+        "aging_31_60": 0.0089,
+        "aging_61_90": 0.0057,
+        "aging_90_plus": 0.0,
+        "historical_on_time_ratio": 0.9753,
+        "prior_defaults": 0,
+        "relationship_months": 8,
+        "collateral_coverage": 1.078
+      },
+      "quotes": {
+        "uid0": {
+          "packet_id": "rcv_011224",
+          "default_probability": 0.004904,
+          "expected_days_to_pay": 26.971,
+          "fair_discount_bps": 64.76,
+          "ci_low": 0.001675,
+          "ci_high": 0.014269,
+          "model_commitment_hash": "085cf22b44fa6e50dc681f6bfb372c465842f39fbaaa6503cd01e1c3c34ad429"
+        },
+        "uid1": {
+          "packet_id": "rcv_011224",
+          "default_probability": 0.002048,
+          "expected_days_to_pay": 23.523,
+          "fair_discount_bps": 48.88,
+          "ci_low": 0.0,
+          "ci_high": 0.030542,
+          "model_commitment_hash": "3f24c3c66d5bae3d365a2a2989fe75b29ac3f1bcdc0d8a65e7f8c044fb026eed"
+        },
+        "uid2": {
+          "packet_id": "rcv_011224",
+          "default_probability": 0.006579,
+          "expected_days_to_pay": 27.803,
+          "fair_discount_bps": 71.95,
+          "ci_low": 0.005684,
+          "ci_high": 0.007615,
+          "model_commitment_hash": "8d4efb63c1dc5e81091020ada9e609fccff3191af81f930073a0451713a605e4"
+        },
+        "uid3": {
+          "packet_id": "rcv_011224",
+          "default_probability": 0.00565,
+          "expected_days_to_pay": 21.813,
+          "fair_discount_bps": 58.12,
+          "ci_low": 0.0,
+          "ci_high": 0.059141,
+          "model_commitment_hash": "0ac430f013783d9b7b6298eb31947a5ae2659f9d5f1e5d08c602800d452ac66c"
+        },
+        "uid4": {
+          "packet_id": "rcv_011224",
+          "default_probability": 0.20125,
+          "expected_days_to_pay": 61.1,
+          "fair_discount_bps": 795.25,
+          "ci_low": 0.10125,
+          "ci_high": 0.30125,
+          "model_commitment_hash": "55bffaf2a7cb21071e4d071e95193678ada3f81c2b09cd1c99e5cf2deb47b2c9"
+        },
+        "uid5": {
+          "packet_id": "rcv_011224",
+          "default_probability": 0.009838,
+          "expected_days_to_pay": 26.979,
+          "fair_discount_bps": 64.76,
+          "ci_low": 0.001675,
+          "ci_high": 0.014269,
+          "model_commitment_hash": "copycat-relay"
+        }
+      },
+      "outcome": {
+        "defaulted": 0,
+        "days_to_pay": 24.7
+      }
+    },
+    {
+      "packet": {
+        "product": "collateralized_debt",
+        "face_value": 273200.07,
+        "currency": "NGN",
+        "tenor_days": 90,
+        "sector": "agriculture",
+        "obligor_revenue_kusd": 1377.7,
+        "obligor_leverage": 1.897,
+        "obligor_current_ratio": 1.94,
+        "obligor_dso_days": 141.0,
+        "aging_current": 0.3867390000000001,
+        "aging_1_30": 0.230823,
+        "aging_31_60": 0.262026,
+        "aging_61_90": 0.09681,
+        "aging_90_plus": 0.023602,
+        "historical_on_time_ratio": 0.8002,
+        "prior_defaults": 1,
+        "relationship_months": 85,
+        "collateral_coverage": 0.964
+      },
+      "quotes": {
+        "uid0": {
+          "packet_id": "rcv_009247",
+          "default_probability": 0.048409,
+          "expected_days_to_pay": 127.006,
+          "fair_discount_bps": 410.33,
+          "ci_low": 0.017024,
+          "ci_high": 0.130002,
+          "model_commitment_hash": "085cf22b44fa6e50dc681f6bfb372c465842f39fbaaa6503cd01e1c3c34ad429"
+        },
+        "uid1": {
+          "packet_id": "rcv_009247",
+          "default_probability": 0.148404,
+          "expected_days_to_pay": 119.451,
+          "fair_discount_bps": 777.28,
+          "ci_low": 0.100052,
+          "ci_high": 0.196756,
+          "model_commitment_hash": "3f24c3c66d5bae3d365a2a2989fe75b29ac3f1bcdc0d8a65e7f8c044fb026eed"
+        },
+        "uid2": {
+          "packet_id": "rcv_009247",
+          "default_probability": 0.05866,
+          "expected_days_to_pay": 114.607,
+          "fair_discount_bps": 427.25,
+          "ci_low": 0.050816,
+          "ci_high": 0.067629,
+          "model_commitment_hash": "8d4efb63c1dc5e81091020ada9e609fccff3191af81f930073a0451713a605e4"
+        },
+        "uid3": {
+          "packet_id": "rcv_009247",
+          "default_probability": 0.019137,
+          "expected_days_to_pay": 105.541,
+          "fair_discount_bps": 260.75,
+          "ci_low": 0.0,
+          "ci_high": 0.167557,
+          "model_commitment_hash": "0ac430f013783d9b7b6298eb31947a5ae2659f9d5f1e5d08c602800d452ac66c"
+        },
+        "uid4": {
+          "packet_id": "rcv_009247",
+          "default_probability": 0.20125,
+          "expected_days_to_pay": 61.1,
+          "fair_discount_bps": 874.4,
+          "ci_low": 0.10125,
+          "ci_high": 0.30125,
+          "model_commitment_hash": "55bffaf2a7cb21071e4d071e95193678ada3f81c2b09cd1c99e5cf2deb47b2c9"
+        },
+        "uid5": {
+          "packet_id": "rcv_009247",
+          "default_probability": 0.046654,
+          "expected_days_to_pay": 127.151,
+          "fair_discount_bps": 410.33,
+          "ci_low": 0.017024,
+          "ci_high": 0.130002,
+          "model_commitment_hash": "copycat-relay"
+        }
+      },
+      "outcome": {
+        "defaulted": 0,
+        "days_to_pay": 120.8
+      }
+    },
+    {
+      "packet": {
+        "product": "invoice",
+        "face_value": 16461.33,
+        "currency": "USD",
+        "tenor_days": 120,
+        "sector": "agriculture",
+        "obligor_revenue_kusd": 2226.1,
+        "obligor_leverage": 0.964,
+        "obligor_current_ratio": 1.025,
+        "obligor_dso_days": 145.4,
+        "aging_current": 0.7515,
+        "aging_1_30": 0.0402,
+        "aging_31_60": 0.1977,
+        "aging_61_90": 0.0106,
+        "aging_90_plus": 0.0,
+        "historical_on_time_ratio": 0.7051,
+        "prior_defaults": 1,
+        "relationship_months": 91,
+        "collateral_coverage": 0.26
+      },
+      "quotes": {
+        "uid0": {
+          "packet_id": "rcv_010000",
+          "default_probability": 0.032711,
+          "expected_days_to_pay": 132.002,
+          "fair_discount_bps": 438.96,
+          "ci_low": 0.011382,
+          "ci_high": 0.090358,
+          "model_commitment_hash": "085cf22b44fa6e50dc681f6bfb372c465842f39fbaaa6503cd01e1c3c34ad429"
+        },
+        "uid1": {
+          "packet_id": "rcv_010000",
+          "default_probability": 0.239848,
+          "expected_days_to_pay": 189.536,
+          "fair_discount_bps": 1832.5,
+          "ci_low": 0.18692,
+          "ci_high": 0.292775,
+          "model_commitment_hash": "3f24c3c66d5bae3d365a2a2989fe75b29ac3f1bcdc0d8a65e7f8c044fb026eed"
+        },
+        "uid2": {
+          "packet_id": "rcv_010000",
+          "default_probability": 0.069372,
+          "expected_days_to_pay": 178.907,
+          "fair_discount_bps": 751.0,
+          "ci_low": 0.060187,
+          "ci_high": 0.07984,
+          "model_commitment_hash": "8d4efb63c1dc5e81091020ada9e609fccff3191af81f930073a0451713a605e4"
+        },
+        "uid3": {
+          "packet_id": "rcv_010000",
+          "default_probability": 0.01934,
+          "expected_days_to_pay": 130.508,
+          "fair_discount_bps": 352.95,
+          "ci_low": 0.0,
+          "ci_high": 0.10659,
+          "model_commitment_hash": "0ac430f013783d9b7b6298eb31947a5ae2659f9d5f1e5d08c602800d452ac66c"
+        },
+        "uid4": {
+          "packet_id": "rcv_010000",
+          "default_probability": 0.20125,
+          "expected_days_to_pay": 61.1,
+          "fair_discount_bps": 1363.2,
+          "ci_low": 0.10125,
+          "ci_high": 0.30125,
+          "model_commitment_hash": "55bffaf2a7cb21071e4d071e95193678ada3f81c2b09cd1c99e5cf2deb47b2c9"
+        },
+        "uid5": {
+          "packet_id": "rcv_010000",
+          "default_probability": 0.036753,
+          "expected_days_to_pay": 131.996,
+          "fair_discount_bps": 438.96,
+          "ci_low": 0.011382,
+          "ci_high": 0.090358,
+          "model_commitment_hash": "copycat-relay"
+        }
+      },
+      "outcome": {
+        "defaulted": 0,
+        "days_to_pay": 119.5
+      }
+    },
+    {
+      "packet": {
+        "product": "sme_credit",
+        "face_value": 9832.39,
+        "currency": "NGN",
+        "tenor_days": 60,
+        "sector": "healthcare_supply",
+        "obligor_revenue_kusd": 6848.1,
+        "obligor_leverage": 1.379,
+        "obligor_current_ratio": 0.796,
+        "obligor_dso_days": 94.5,
+        "aging_current": 0.889,
+        "aging_1_30": 0.0559,
+        "aging_31_60": 0.0452,
+        "aging_61_90": 0.0028,
+        "aging_90_plus": 0.0071,
+        "historical_on_time_ratio": 0.8991,
+        "prior_defaults": 0,
+        "relationship_months": 61,
+        "collateral_coverage": 0.221
+      },
+      "quotes": {
+        "uid0": {
+          "packet_id": "rcv_009091",
+          "default_probability": 0.018015,
+          "expected_days_to_pay": 60.648,
+          "fair_discount_bps": 222.71,
+          "ci_low": 0.006207,
+          "ci_high": 0.051131,
+          "model_commitment_hash": "085cf22b44fa6e50dc681f6bfb372c465842f39fbaaa6503cd01e1c3c34ad429"
+        },
+        "uid1": {
+          "packet_id": "rcv_009091",
+          "default_probability": 0.024681,
+          "expected_days_to_pay": 53.779,
+          "fair_discount_bps": 252.93,
+          "ci_low": 0.0,
+          "ci_high": 0.060211,
+          "model_commitment_hash": "3f24c3c66d5bae3d365a2a2989fe75b29ac3f1bcdc0d8a65e7f8c044fb026eed"
+        },
+        "uid2": {
+          "packet_id": "rcv_009091",
+          "default_probability": 0.037211,
+          "expected_days_to_pay": 56.972,
+          "fair_discount_bps": 338.4,
+          "ci_low": 0.032088,
+          "ci_high": 0.043116,
+          "model_commitment_hash": "8d4efb63c1dc5e81091020ada9e609fccff3191af81f930073a0451713a605e4"
+        },
+        "uid3": {
+          "packet_id": "rcv_009091",
+          "default_probability": 0.011704,
+          "expected_days_to_pay": 70.919,
+          "fair_discount_bps": 200.82,
+          "ci_low": 0.0,
+          "ci_high": 0.081998,
+          "model_commitment_hash": "0ac430f013783d9b7b6298eb31947a5ae2659f9d5f1e5d08c602800d452ac66c"
+        },
+        "uid4": {
+          "packet_id": "rcv_009091",
+          "default_probability": 0.20125,
+          "expected_days_to_pay": 61.1,
+          "fair_discount_bps": 1390.28,
+          "ci_low": 0.10125,
+          "ci_high": 0.30125,
+          "model_commitment_hash": "55bffaf2a7cb21071e4d071e95193678ada3f81c2b09cd1c99e5cf2deb47b2c9"
+        },
+        "uid5": {
+          "packet_id": "rcv_009091",
+          "default_probability": 0.013587,
+          "expected_days_to_pay": 60.586,
+          "fair_discount_bps": 222.71,
+          "ci_low": 0.006207,
+          "ci_high": 0.051131,
+          "model_commitment_hash": "copycat-relay"
+        }
+      },
+      "outcome": {
+        "defaulted": 0,
+        "days_to_pay": 54.5
+      }
+    },
+    {
+      "packet": {
+        "product": "invoice",
+        "face_value": 16785.46,
+        "currency": "NGN",
+        "tenor_days": 90,
+        "sector": "construction",
+        "obligor_revenue_kusd": 3014.3,
+        "obligor_leverage": 1.168,
+        "obligor_current_ratio": 1.346,
+        "obligor_dso_days": 86.6,
+        "aging_current": 0.8526,
+        "aging_1_30": 0.1359,
+        "aging_31_60": 0.0109,
+        "aging_61_90": 0.0006,
+        "aging_90_plus": 0.0,
+        "historical_on_time_ratio": 0.7774,
+        "prior_defaults": 0,
+        "relationship_months": 123,
+        "collateral_coverage": 0.051
+      },
+      "quotes": {
+        "uid0": {
+          "packet_id": "rcv_010063",
+          "default_probability": 0.004275,
+          "expected_days_to_pay": 109.385,
+          "fair_discount_bps": 224.52,
+          "ci_low": 0.00146,
+          "ci_high": 0.012454,
+          "model_commitment_hash": "085cf22b44fa6e50dc681f6bfb372c465842f39fbaaa6503cd01e1c3c34ad429"
+        },
+        "uid1": {
+          "packet_id": "rcv_010063",
+          "default_probability": 0.124237,
+          "expected_days_to_pay": 112.843,
+          "fair_discount_bps": 1064.9,
+          "ci_low": 0.077526,
+          "ci_high": 0.170947,
+          "model_commitment_hash": "3f24c3c66d5bae3d365a2a2989fe75b29ac3f1bcdc0d8a65e7f8c044fb026eed"
+        },
+        "uid2": {
+          "packet_id": "rcv_010063",
+          "default_probability": 0.04025,
+          "expected_days_to_pay": 118.479,
+          "fair_discount_bps": 490.89,
+          "ci_low": 0.035047,
+          "ci_high": 0.046188,
+          "model_commitment_hash": "8d4efb63c1dc5e81091020ada9e609fccff3191af81f930073a0451713a605e4"
+        },
+        "uid3": {
+          "packet_id": "rcv_010063",
+          "default_probability": 0.00348,
+          "expected_days_to_pay": 150.557,
+          "fair_discount_bps": 292.31,
+          "ci_low": 0.0,
+          "ci_high": 0.063073,
+          "model_commitment_hash": "0ac430f013783d9b7b6298eb31947a5ae2659f9d5f1e5d08c602800d452ac66c"
+        },
+        "uid4": {
+          "packet_id": "rcv_010063",
+          "default_probability": 0.20125,
+          "expected_days_to_pay": 61.1,
+          "fair_discount_bps": 1508.31,
+          "ci_low": 0.10125,
+          "ci_high": 0.30125,
+          "model_commitment_hash": "55bffaf2a7cb21071e4d071e95193678ada3f81c2b09cd1c99e5cf2deb47b2c9"
+        },
+        "uid5": {
+          "packet_id": "rcv_010063",
+          "default_probability": 0.004689,
+          "expected_days_to_pay": 109.601,
+          "fair_discount_bps": 224.52,
+          "ci_low": 0.00146,
+          "ci_high": 0.012454,
+          "model_commitment_hash": "copycat-relay"
+        }
+      },
+      "outcome": {
+        "defaulted": 0,
+        "days_to_pay": 118.3
+      }
+    },
+    {
+      "packet": {
+        "product": "collateralized_debt",
+        "face_value": 179640.27,
+        "currency": "USD",
+        "tenor_days": 45,
+        "sector": "retail",
+        "obligor_revenue_kusd": 676.3,
+        "obligor_leverage": 0.99,
+        "obligor_current_ratio": 2.09,
+        "obligor_dso_days": 46.3,
+        "aging_current": 0.90351,
+        "aging_1_30": 0.070893,
+        "aging_31_60": 0.020398,
+        "aging_61_90": 0.005199,
+        "aging_90_plus": 0.0,
+        "historical_on_time_ratio": 0.7922,
+        "prior_defaults": 0,
+        "relationship_months": 63,
+        "collateral_coverage": 0.879
+      },
+      "quotes": {
+        "uid0": {
+          "packet_id": "rcv_010498",
+          "default_probability": 0.01295,
+          "expected_days_to_pay": 41.603,
+          "fair_discount_bps": 127.15,
+          "ci_low": 0.004447,
+          "ci_high": 0.037106,
+          "model_commitment_hash": "085cf22b44fa6e50dc681f6bfb372c465842f39fbaaa6503cd01e1c3c34ad429"
+        },
+        "uid1": {
+          "packet_id": "rcv_010498",
+          "default_probability": 0.006423,
+          "expected_days_to_pay": 34.08,
+          "fair_discount_bps": 87.01,
+          "ci_low": 0.0,
+          "ci_high": 0.037136,
+          "model_commitment_hash": "3f24c3c66d5bae3d365a2a2989fe75b29ac3f1bcdc0d8a65e7f8c044fb026eed"
+        },
+        "uid2": {
+          "packet_id": "rcv_010498",
+          "default_probability": 0.011225,
+          "expected_days_to_pay": 37.522,
+          "fair_discount_bps": 112.81,
+          "ci_low": 0.009763,
+          "ci_high": 0.012903,
+          "model_commitment_hash": "8d4efb63c1dc5e81091020ada9e609fccff3191af81f930073a0451713a605e4"
+        },
+        "uid3": {
+          "packet_id": "rcv_010498",
+          "default_probability": 0.004373,
+          "expected_days_to_pay": 49.443,
+          "fair_discount_bps": 105.97,
+          "ci_low": 0.0,
+          "ci_high": 0.081507,
+          "model_commitment_hash": "0ac430f013783d9b7b6298eb31947a5ae2659f9d5f1e5d08c602800d452ac66c"
+        },
+        "uid4": {
+          "packet_id": "rcv_010498",
+          "default_probability": 0.20125,
+          "expected_days_to_pay": 61.1,
+          "fair_discount_bps": 933.42,
+          "ci_low": 0.10125,
+          "ci_high": 0.30125,
+          "model_commitment_hash": "55bffaf2a7cb21071e4d071e95193678ada3f81c2b09cd1c99e5cf2deb47b2c9"
+        },
+        "uid5": {
+          "packet_id": "rcv_010498",
+          "default_probability": 0.010076,
+          "expected_days_to_pay": 41.629,
+          "fair_discount_bps": 127.15,
+          "ci_low": 0.004447,
+          "ci_high": 0.037106,
+          "model_commitment_hash": "copycat-relay"
+        }
+      },
+      "outcome": {
+        "defaulted": 0,
+        "days_to_pay": 42.6
+      }
+    },
+    {
+      "packet": {
+        "product": "invoice",
+        "face_value": 14442.55,
+        "currency": "USD",
+        "tenor_days": 60,
+        "sector": "manufacturing",
+        "obligor_revenue_kusd": 2272.7,
+        "obligor_leverage": 1.249,
+        "obligor_current_ratio": 2.673,
+        "obligor_dso_days": 57.1,
+        "aging_current": 0.871513,
+        "aging_1_30": 0.087691,
+        "aging_31_60": 0.032497,
+        "aging_61_90": 0.008299,
+        "aging_90_plus": 0.0,
+        "historical_on_time_ratio": 0.8027,
+        "prior_defaults": 1,
+        "relationship_months": 125,
+        "collateral_coverage": 0.116
+      },
+      "quotes": {
+        "uid0": {
+          "packet_id": "rcv_011838",
+          "default_probability": 0.00831,
+          "expected_days_to_pay": 58.338,
+          "fair_discount_bps": 159.81,
+          "ci_low": 0.002845,
+          "ci_high": 0.024023,
+          "model_commitment_hash": "085cf22b44fa6e50dc681f6bfb372c465842f39fbaaa6503cd01e1c3c34ad429"
+        },
+        "uid1": {
+          "packet_id": "rcv_011838",
+          "default_probability": 0.019892,
+          "expected_days_to_pay": 52.574,
+          "fair_discount_bps": 227.5,
+          "ci_low": 0.0,
+          "ci_high": 0.054429,
+          "model_commitment_hash": "3f24c3c66d5bae3d365a2a2989fe75b29ac3f1bcdc0d8a65e7f8c044fb026eed"
+        },
+        "uid2": {
+          "packet_id": "rcv_011838",
+          "default_probability": 0.021182,
+          "expected_days_to_pay": 56.343,
+          "fair_discount_bps": 242.89,
+          "ci_low": 0.01849,
+          "ci_high": 0.024258,
+          "model_commitment_hash": "8d4efb63c1dc5e81091020ada9e609fccff3191af81f930073a0451713a605e4"
+        },
+        "uid3": {
+          "packet_id": "rcv_011838",
+          "default_probability": 0.025411,
+          "expected_days_to_pay": 49.055,
+          "fair_discount_bps": 258.37,
+          "ci_low": 0.0,
+          "ci_high": 0.075992,
+          "model_commitment_hash": "0ac430f013783d9b7b6298eb31947a5ae2659f9d5f1e5d08c602800d452ac66c"
+        },
+        "uid4": {
+          "packet_id": "rcv_011838",
+          "default_probability": 0.20125,
+          "expected_days_to_pay": 61.1,
+          "fair_discount_bps": 1463.18,
+          "ci_low": 0.10125,
+          "ci_high": 0.30125,
+          "model_commitment_hash": "55bffaf2a7cb21071e4d071e95193678ada3f81c2b09cd1c99e5cf2deb47b2c9"
+        },
+        "uid5": {
+          "packet_id": "rcv_011838",
+          "default_probability": 0.004892,
+          "expected_days_to_pay": 58.352,
+          "fair_discount_bps": 159.81,
+          "ci_low": 0.002845,
+          "ci_high": 0.024023,
+          "model_commitment_hash": "copycat-relay"
+        }
+      },
+      "outcome": {
+        "defaulted": 0,
+        "days_to_pay": 49.5
+      }
+    },
+    {
+      "packet": {
+        "product": "invoice",
+        "face_value": 54566.55,
+        "currency": "USD",
+        "tenor_days": 45,
+        "sector": "construction",
+        "obligor_revenue_kusd": 558.4,
+        "obligor_leverage": 1.08,
+        "obligor_current_ratio": 0.874,
+        "obligor_dso_days": 59.6,
+        "aging_current": 0.7853,
+        "aging_1_30": 0.1063,
+        "aging_31_60": 0.1043,
+        "aging_61_90": 0.0041,
+        "aging_90_plus": 0.0,
+        "historical_on_time_ratio": 0.9497,
+        "prior_defaults": 0,
+        "relationship_months": 118,
+        "collateral_coverage": 0.178
+      },
+      "quotes": {
+        "uid0": {
+          "packet_id": "rcv_009839",
+          "default_probability": 0.024126,
+          "expected_days_to_pay": 54.122,
+          "fair_discount_bps": 253.58,
+          "ci_low": 0.008346,
+          "ci_high": 0.067702,
+          "model_commitment_hash": "085cf22b44fa6e50dc681f6bfb372c465842f39fbaaa6503cd01e1c3c34ad429"
+        },
+        "uid1": {
+          "packet_id": "rcv_009839",
+          "default_probability": 0.036403,
+          "expected_days_to_pay": 48.98,
+          "fair_discount_bps": 324.43,
+          "ci_low": 0.0,
+          "ci_high": 0.07399,
+          "model_commitment_hash": "3f24c3c66d5bae3d365a2a2989fe75b29ac3f1bcdc0d8a65e7f8c044fb026eed"
+        },
+        "uid2": {
+          "packet_id": "rcv_009839",
+          "default_probability": 0.026955,
+          "expected_days_to_pay": 51.983,
+          "fair_discount_bps": 268.21,
+          "ci_low": 0.023429,
+          "ci_high": 0.030995,
+          "model_commitment_hash": "8d4efb63c1dc5e81091020ada9e609fccff3191af81f930073a0451713a605e4"
+        },
+        "uid3": {
+          "packet_id": "rcv_009839",
+          "default_probability": 0.04779,
+          "expected_days_to_pay": 41.746,
+          "fair_discount_bps": 385.74,
+          "ci_low": 0.0,
+          "ci_high": 0.13546,
+          "model_commitment_hash": "0ac430f013783d9b7b6298eb31947a5ae2659f9d5f1e5d08c602800d452ac66c"
+        },
+        "uid4": {
+          "packet_id": "rcv_009839",
+          "default_probability": 0.20125,
+          "expected_days_to_pay": 61.1,
+          "fair_discount_bps": 1420.13,
+          "ci_low": 0.10125,
+          "ci_high": 0.30125,
+          "model_commitment_hash": "55bffaf2a7cb21071e4d071e95193678ada3f81c2b09cd1c99e5cf2deb47b2c9"
+        },
+        "uid5": {
+          "packet_id": "rcv_009839",
+          "default_probability": 0.020265,
+          "expected_days_to_pay": 54.077,
+          "fair_discount_bps": 253.58,
+          "ci_low": 0.008346,
+          "ci_high": 0.067702,
+          "model_commitment_hash": "copycat-relay"
+        }
+      },
+      "outcome": {
+        "defaulted": 0,
+        "days_to_pay": 55.1
+      }
+    },
+    {
+      "packet": {
+        "product": "collateralized_debt",
+        "face_value": 72181.81,
+        "currency": "EUR",
+        "tenor_days": 90,
+        "sector": "wholesale",
+        "obligor_revenue_kusd": 1571.0,
+        "obligor_leverage": 1.532,
+        "obligor_current_ratio": 5.335,
+        "obligor_dso_days": 93.3,
+        "aging_current": 0.957104,
+        "aging_1_30": 0.040396,
+        "aging_31_60": 0.0018,
+        "aging_61_90": 0.0007,
+        "aging_90_plus": 0.0,
+        "historical_on_time_ratio": 0.757,
+        "prior_defaults": 0,
+        "relationship_months": 54,
+        "collateral_coverage": 1.687
+      },
+      "quotes": {
+        "uid0": {
+          "packet_id": "rcv_010194",
+          "default_probability": 0.001687,
+          "expected_days_to_pay": 82.882,
+          "fair_discount_bps": 150.9,
+          "ci_low": 0.000575,
+          "ci_high": 0.004938,
+          "model_commitment_hash": "085cf22b44fa6e50dc681f6bfb372c465842f39fbaaa6503cd01e1c3c34ad429"
+        },
+        "uid1": {
+          "packet_id": "rcv_010194",
+          "default_probability": 0.008938,
+          "expected_days_to_pay": 67.32,
+          "fair_discount_bps": 137.36,
+          "ci_low": 0.0,
+          "ci_high": 0.040562,
+          "model_commitment_hash": "3f24c3c66d5bae3d365a2a2989fe75b29ac3f1bcdc0d8a65e7f8c044fb026eed"
+        },
+        "uid2": {
+          "packet_id": "rcv_010194",
+          "default_probability": 0.00379,
+          "expected_days_to_pay": 79.328,
+          "fair_discount_bps": 148.68,
+          "ci_low": 0.003277,
+          "ci_high": 0.004381,
+          "model_commitment_hash": "8d4efb63c1dc5e81091020ada9e609fccff3191af81f930073a0451713a605e4"
+        },
+        "uid3": {
+          "packet_id": "rcv_010194",
+          "default_probability": 0.002024,
+          "expected_days_to_pay": 85.194,
+          "fair_discount_bps": 155.67,
+          "ci_low": 0.0,
+          "ci_high": 0.0576,
+          "model_commitment_hash": "0ac430f013783d9b7b6298eb31947a5ae2659f9d5f1e5d08c602800d452ac66c"
+        },
+        "uid4": {
+          "packet_id": "rcv_010194",
+          "default_probability": 0.20125,
+          "expected_days_to_pay": 61.1,
+          "fair_discount_bps": 502.25,
+          "ci_low": 0.10125,
+          "ci_high": 0.30125,
+          "model_commitment_hash": "55bffaf2a7cb21071e4d071e95193678ada3f81c2b09cd1c99e5cf2deb47b2c9"
+        },
+        "uid5": {
+          "packet_id": "rcv_010194",
+          "default_probability": 0.0001,
+          "expected_days_to_pay": 82.727,
+          "fair_discount_bps": 150.9,
+          "ci_low": 0.0001,
+          "ci_high": 0.004938,
+          "model_commitment_hash": "copycat-relay"
+        }
+      },
+      "outcome": {
+        "defaulted": 0,
+        "days_to_pay": 108.1
+      }
+    },
+    {
+      "packet": {
+        "product": "sme_credit",
+        "face_value": 202448.24,
+        "currency": "EUR",
+        "tenor_days": 30,
+        "sector": "manufacturing",
+        "obligor_revenue_kusd": 622.8,
+        "obligor_leverage": 0.513,
+        "obligor_current_ratio": 2.773,
+        "obligor_dso_days": 41.8,
+        "aging_current": 0.8465,
+        "aging_1_30": 0.0688,
+        "aging_31_60": 0.0844,
+        "aging_61_90": 0.0,
+        "aging_90_plus": 0.0003,
+        "historical_on_time_ratio": 0.7371,
+        "prior_defaults": 0,
+        "relationship_months": 25,
+        "collateral_coverage": 1.108
+      },
+      "quotes": {
+        "uid0": {
+          "packet_id": "rcv_010252",
+          "default_probability": 0.033329,
+          "expected_days_to_pay": 31.216,
+          "fair_discount_bps": 165.82,
+          "ci_low": 0.011602,
+          "ci_high": 0.091962,
+          "model_commitment_hash": "085cf22b44fa6e50dc681f6bfb372c465842f39fbaaa6503cd01e1c3c34ad429"
+        },
+        "uid1": {
+          "packet_id": "rcv_010252",
+          "default_probability": 0.009149,
+          "expected_days_to_pay": 29.988,
+          "fair_discount_bps": 83.66,
+          "ci_low": 0.0,
+          "ci_high": 0.040842,
+          "model_commitment_hash": "3f24c3c66d5bae3d365a2a2989fe75b29ac3f1bcdc0d8a65e7f8c044fb026eed"
+        },
+        "uid2": {
+          "packet_id": "rcv_010252",
+          "default_probability": 0.014492,
+          "expected_days_to_pay": 32.533,
+          "fair_discount_bps": 105.87,
+          "ci_low": 0.012639,
+          "ci_high": 0.016612,
+          "model_commitment_hash": "8d4efb63c1dc5e81091020ada9e609fccff3191af81f930073a0451713a605e4"
+        },
+        "uid3": {
+          "packet_id": "rcv_010252",
+          "default_probability": 0.004016,
+          "expected_days_to_pay": 35.096,
+          "fair_discount_bps": 75.78,
+          "ci_low": 0.0,
+          "ci_high": 0.099882,
+          "model_commitment_hash": "0ac430f013783d9b7b6298eb31947a5ae2659f9d5f1e5d08c602800d452ac66c"
+        },
+        "uid4": {
+          "packet_id": "rcv_010252",
+          "default_probability": 0.20125,
+          "expected_days_to_pay": 61.1,
+          "fair_discount_bps": 774.42,
+          "ci_low": 0.10125,
+          "ci_high": 0.30125,
+          "model_commitment_hash": "55bffaf2a7cb21071e4d071e95193678ada3f81c2b09cd1c99e5cf2deb47b2c9"
+        },
+        "uid5": {
+          "packet_id": "rcv_010252",
+          "default_probability": 0.028694,
+          "expected_days_to_pay": 31.096,
+          "fair_discount_bps": 165.82,
+          "ci_low": 0.011602,
+          "ci_high": 0.091962,
+          "model_commitment_hash": "copycat-relay"
+        }
+      },
+      "outcome": {
+        "defaulted": 0,
+        "days_to_pay": 29.2
+      }
+    }
+  ]
+}

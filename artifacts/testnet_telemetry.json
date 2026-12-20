@@ -1,0 +1,14 @@
+{
+  "network": "test",
+  "endpoint": "wss://test.finney.opentensor.ai:443",
+  "queried_at": 1797806975.7296,
+  "block": 8705228,
+  "subnet_registration_cost_tao": 1.0,
+  "subnet_count": 282,
+  "owner_coldkey_balance_tao": 0.0,
+  "owner_coldkey": "5Cm4ywH2azxJ8gWPFgpsdw76PbNsgMKmCVzomTgCZSvk2M9M",
+  "deployment": {
+    "status": "not_registered",
+    "netuid": null
+  }
+}
