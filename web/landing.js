@@ -295,4 +295,77 @@
   }
   resize();
   if (!reduce) draw(); else { t = 1; draw(); }
+
+  // ---------------- landing footer: GSAP ScrollTrigger wordmark and CTA reveals
+  (function () {
+    var footer = document.getElementById("siteFooter");
+    if (!footer) return;
+    var word = document.getElementById("sfWord");
+    var letters = Array.prototype.slice.call(word.querySelectorAll(".sf-ltr > span"));
+    var ltrs = Array.prototype.slice.call(word.querySelectorAll(".sf-ltr"));
+    var titleLines = Array.prototype.slice.call(footer.querySelectorAll(".sf-line > span"));
+    var gridBits = Array.prototype.slice.call(footer.querySelectorAll(".sf-brand, .sf-col, .sf-meta > *, .sf-cta-actions > *"));
+
+    var top = document.getElementById("sfTop");
+    if (top) top.addEventListener("click", function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" }); });
+
+    var status = document.getElementById("sfStatus");
+    if (status && window.fetch) {
+      fetch("/api/health").then(function (r) { return r.ok ? r.json() : null; }).then(function (h) {
+        if (h && h.status === "ok") status.querySelector("span").textContent = "Bittensor testnet, API online";
+      }).catch(function () {});
+    }
+
+    if (reduce || !G) {
+      word.classList.add("sf-in");
+      return;
+    }
+
+    // CTA headline: masked line reveal
+    G.set(titleLines, { yPercent: 110 });
+    G.to(titleLines, { yPercent: 0, duration: 1.2, ease: "expo.out", stagger: 0.12,
+      scrollTrigger: { trigger: ".sf-cta", start: "top 82%", once: true },
+      onComplete: function () { G.set(titleLines, { clearProps: "transform" }); } });
+
+    // columns and meta: staggered rise
+    G.fromTo(gridBits, { autoAlpha: 0, y: 28 }, { autoAlpha: 1, y: 0, duration: 1, ease: "power4.out", stagger: 0.07,
+      scrollTrigger: { trigger: ".sf-grid", start: "top 88%", once: true },
+      onComplete: function () { G.set(gridBits, { clearProps: "transform,opacity,visibility" }); } });
+
+    // giant wordmark: letter-by-letter staggered rise tied to scroll (scrub)
+    G.set(letters, { yPercent: 108 });
+    var wordTl = G.timeline({
+      scrollTrigger: { trigger: word, start: "top 100%", end: "bottom bottom", scrub: 0.8,
+        onLeave: function () { word.classList.add("sf-in"); },
+        onEnterBack: function () { word.classList.remove("sf-in"); } },
+      onComplete: function () { word.classList.add("sf-in"); G.set(letters, { clearProps: "transform" }); }
+    });
+    wordTl.to(letters, { yPercent: 0, ease: "power4.out", stagger: { each: 0.09, from: "start" }, duration: 1 });
+
+    // scroll depth: slight horizontal spread as the footer settles
+    G.fromTo(ltrs, { x: function (i) { return (i - 3) * -6; } }, { x: 0, ease: "none",
+      scrollTrigger: { trigger: word, start: "top bottom", end: "bottom bottom", scrub: 0.8 } });
+
+    // pointer hover: nearby letters stay solid, others recede, hovered letter lifts
+    if (window.matchMedia("(pointer: fine)").matches) {
+      var setters = letters.map(function (el) { return G.quickTo(el, "yPercent", { duration: 0.5, ease: "power3.out" }); });
+      word.addEventListener("pointerenter", function () { word.classList.add("sf-hover"); });
+      word.addEventListener("pointermove", function (e) {
+        var near = -1, best = Infinity;
+        ltrs.forEach(function (l, i) {
+          var r = l.getBoundingClientRect();
+          var d = Math.abs(e.clientX - (r.left + r.width / 2));
+          l.classList.toggle("sf-near", d < r.width * 0.9);
+          if (d < best) { best = d; near = i; }
+        });
+        if (!word.classList.contains("sf-in")) return;
+        setters.forEach(function (s, i) { s(i === near ? -7 : 0); });
+      });
+      word.addEventListener("pointerleave", function () {
+        word.classList.remove("sf-hover");
+        ltrs.forEach(function (l) { l.classList.remove("sf-near"); });
+        if (word.classList.contains("sf-in")) setters.forEach(function (s) { s(0); });
+      });
+    }
+  })();
 })();

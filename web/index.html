@@ -187,10 +187,69 @@
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="mark"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="1.5" y="1.5" width="29" height="29" rx="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 22V10h8.2c2.8 0 4.6 1.6 4.6 4s-1.8 4-4.6 4H13l5.4 4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>Receiva</div>
-    <span>Decentralized credit and receivables underwriting on Bittensor.</span>
-    <span class="mono">&copy; 2026 Receiva</span>
+  <footer class="footer site-footer" id="siteFooter">
+    <div class="sf-wrap">
+      <div class="sf-cta">
+        <div class="sf-cta-copy">
+          <p class="eyebrow">Get started</p>
+          <h2 class="sf-cta-title"><span class="sf-line"><span>Price credit risk</span></span><span class="sf-line"><span>with the open market.</span></span></h2>
+        </div>
+        <div class="sf-cta-actions">
+          <p>Send one receivable and receive the weight averaged consensus of competing underwriting models, with every miner's quote attached.</p>
+          <div class="sf-cta-btns">
+            <a class="btn sheen magnetic" href="/app">Open App <span aria-hidden="true">&rarr;</span></a>
+            <a class="btn ghost sheen" href="/app/quote">Price an invoice</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="sf-grid">
+        <div class="sf-brand">
+          <a class="mark" href="/" aria-label="Receiva home"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="1.5" y="1.5" width="29" height="29" rx="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 22V10h8.2c2.8 0 4.6 1.6 4.6 4s-1.8 4-4.6 4H13l5.4 4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>Receiva</a>
+          <p>Decentralized credit and receivables underwriting on Bittensor.</p>
+          <span class="sf-status mono" id="sfStatus"><i aria-hidden="true"></i><span>Bittensor testnet</span></span>
+        </div>
+        <nav class="sf-col" aria-label="Product">
+          <p class="sf-h mono">Product</p>
+          <a href="/app">Overview</a>
+          <a href="/app/quote">Price Invoice</a>
+          <a href="/app/leaderboard">Miners</a>
+          <a href="/app/network">Network</a>
+        </nav>
+        <nav class="sf-col" aria-label="Protocol">
+          <p class="sf-h mono">Protocol</p>
+          <a href="#mechanism">Mechanism</a>
+          <a href="#flow">Consensus flow</a>
+          <a href="#scoring">Scoring</a>
+          <a href="#markets">Markets</a>
+        </nav>
+        <nav class="sf-col" aria-label="Network">
+          <p class="sf-h mono">Network</p>
+          <a href="#developers">Developers</a>
+          <a href="/api/health">API health</a>
+          <a href="/api/leaderboard">Leaderboard data</a>
+          <a href="/api/telemetry">Network telemetry</a>
+        </nav>
+        <nav class="sf-col" aria-label="Status and legal">
+          <p class="sf-h mono">Status and legal</p>
+          <a href="/app/network">Testnet status</a>
+          <a href="/api/weights">Validator weights</a>
+          <a href="https://github.com/xElvolution/receiva" target="_blank" rel="noreferrer">Source code</a>
+          <a href="https://github.com/xElvolution/receiva/blob/main/LICENSE" target="_blank" rel="noreferrer">MIT License</a>
+        </nav>
+      </div>
+
+      <div class="sf-meta mono">
+        <span>&copy; 2026 Receiva</span>
+        <span class="sf-meta-mid">Commit, reveal, score, reward</span>
+        <a href="#top" class="sf-top" id="sfTop">Back to top <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
+      </div>
+    </div>
+
+    <div class="sf-word" id="sfWord" aria-hidden="true">
+      <span class="sf-ltr"><span>R</span></span><span class="sf-ltr"><span>E</span></span><span class="sf-ltr"><span>C</span></span><span class="sf-ltr"><span>E</span></span><span class="sf-ltr"><span>I</span></span><span class="sf-ltr"><span>V</span></span><span class="sf-ltr"><span>A</span></span>
+    </div>
+    <span class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Receiva</span>
   </footer>
   <script src="/static/vendor/gsap.min.js"></script>
   <script src="/static/vendor/ScrollTrigger.min.js"></script>
