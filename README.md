@@ -71,7 +71,7 @@ Requests without a valid signature from an allowed validator hotkey are rejected
 - Commit arrival time fixes direction, so only the later committer is penalized.
 - Final weight is proportional to `(accuracy^3 * originality)^2`, smoothed across rounds.
 
-See `Receiva-BittensorGlobalHackathon.md` for the full incentive mechanism.
+See [PROPOSAL.md](PROPOSAL.md) and the [Investor & Technical Overview (PDF)](docs/Receiva-Overview.pdf) for the full technical architecture, incentive mechanism, Bittensor integration plan, and roadmap.
 
 ## B2B API
 
